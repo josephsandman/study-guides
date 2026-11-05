@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 252" width="282" height="252" role="img" aria-label="Table of average bond dissociation energies: C=C 615, C–H 410, C–C 350, C–O 350, O–H 460 kJ/mol">
+<title>Table of average bond dissociation energies: C=C 615, C–H 410, C–C 350, C–O 350, O–H 460 kJ/mol</title>
+<rect width="282" height="252" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<rect x="16" y="164" width="250" height="36" fill="#f2f2ee"/>
+<rect x="16" y="92" width="250" height="36" fill="#f2f2ee"/>
+<text x="26" y="42" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">Bond</text>
+<text x="252" y="42" font-size="19" text-anchor="end" font-weight="bold" font-style="normal" fill="#1a1a1a">D, kJ/mol</text>
+<line x1="16" y1="56" x2="266" y2="56" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="126" y1="22" x2="126" y2="236" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="26" y="81" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">C=C</text>
+<text x="252" y="81" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">615</text>
+<text x="26" y="117" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">C–H</text>
+<text x="252" y="117" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">410</text>
+<text x="26" y="153" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">C–C</text>
+<text x="252" y="153" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">350</text>
+<text x="26" y="189" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">C–O</text>
+<text x="252" y="189" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">350</text>
+<text x="26" y="225" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">O–H</text>
+<text x="252" y="225" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">460</text>
+</g>
+</svg>

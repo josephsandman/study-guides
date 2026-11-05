@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 180" width="362" height="180" role="img" aria-label="Table of standard enthalpies of formation: C2H2(g) +227.4, CO2(g) −393.5, H2O(g) −241.8 kJ/mol">
+<title>Table of standard enthalpies of formation: C2H2(g) +227.4, CO2(g) −393.5, H2O(g) −241.8 kJ/mol</title>
+<rect width="362" height="180" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<rect x="16" y="92" width="330" height="36" fill="#f2f2ee"/>
+<text x="26" y="42" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">Species</text>
+<text x="332" y="42" font-size="19" text-anchor="end" font-weight="bold" font-style="normal" fill="#1a1a1a">ΔH°<tspan font-size="13" dy="0.28em">f</tspan><tspan dy="-0.28em">​</tspan>, kJ/mol</text>
+<line x1="16" y1="56" x2="346" y2="56" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="176" y1="22" x2="176" y2="164" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="26" y="81" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">C<tspan font-size="13" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan>H<tspan font-size="13" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan>(g)</text>
+<text x="332" y="81" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">+227.4</text>
+<text x="26" y="117" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">CO<tspan font-size="13" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan>(g)</text>
+<text x="332" y="117" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">−393.5</text>
+<text x="26" y="153" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">H<tspan font-size="13" dy="0.28em">2</tspan><tspan dy="-0.28em">​</tspan>O(g)</text>
+<text x="332" y="153" font-size="19" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a">−241.8</text>
+</g>
+</svg>

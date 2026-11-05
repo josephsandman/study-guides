@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Three proposed pairs of NCS⁻ resonance structures, labeled I, II and III">
+<title>Three proposed pairs of NCS⁻ resonance structures, labeled I, II and III</title>
+<rect width="600" height="300" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<text x="30" y="68" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">I</text>
+<line x1="126.0" y1="54.5" x2="146.0" y2="54.5" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="60.0" x2="146.0" y2="60.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="65.5" x2="146.0" y2="65.5" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="178.0" y1="60.0" x2="198.0" y2="60.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="110" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="92.0" cy="55.0" r="2.3"/><circle cx="92.0" cy="65.0" r="2.3"/>
+<text x="162" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="214" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="209.0" cy="42.0" r="2.3"/><circle cx="219.0" cy="42.0" r="2.3"/><circle cx="209.0" cy="78.0" r="2.3"/><circle cx="219.0" cy="78.0" r="2.3"/><circle cx="232.0" cy="55.0" r="2.3"/><circle cx="232.0" cy="65.0" r="2.3"/>
+<path d="M85,34 H78 V86 H85" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M241,34 H248 V86 H241" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="252" y="46" font-size="20">−</text>
+<text x="320" y="67" font-size="20" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">and</text>
+<line x1="436.0" y1="56.4" x2="456.0" y2="56.4" stroke="#1a1a1a" stroke-width="1.8"/><line x1="436.0" y1="63.6" x2="456.0" y2="63.6" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="488.0" y1="56.4" x2="508.0" y2="56.4" stroke="#1a1a1a" stroke-width="1.8"/><line x1="488.0" y1="63.6" x2="508.0" y2="63.6" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="420" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="402.0" cy="55.0" r="2.3"/><circle cx="402.0" cy="65.0" r="2.3"/><circle cx="415.0" cy="42.0" r="2.3"/><circle cx="425.0" cy="42.0" r="2.3"/>
+<text x="472" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="524" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="519.0" cy="42.0" r="2.3"/><circle cx="529.0" cy="42.0" r="2.3"/><circle cx="542.0" cy="55.0" r="2.3"/><circle cx="542.0" cy="65.0" r="2.3"/>
+<path d="M395,34 H388 V86 H395" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M551,34 H558 V86 H551" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="562" y="46" font-size="20">−</text>
+<text x="30" y="158" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">II</text>
+<line x1="126.0" y1="144.5" x2="146.0" y2="144.5" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="150.0" x2="146.0" y2="150.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="155.5" x2="146.0" y2="155.5" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="178.0" y1="150.0" x2="198.0" y2="150.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="110" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="92.0" cy="145.0" r="2.3"/><circle cx="92.0" cy="155.0" r="2.3"/>
+<text x="162" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="214" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="209.0" cy="132.0" r="2.3"/><circle cx="219.0" cy="132.0" r="2.3"/><circle cx="209.0" cy="168.0" r="2.3"/><circle cx="219.0" cy="168.0" r="2.3"/><circle cx="232.0" cy="145.0" r="2.3"/><circle cx="232.0" cy="155.0" r="2.3"/>
+<path d="M85,124 H78 V176 H85" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M241,124 H248 V176 H241" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="252" y="136" font-size="20">−</text>
+<text x="320" y="157" font-size="20" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">and</text>
+<line x1="436.0" y1="144.5" x2="456.0" y2="144.5" stroke="#1a1a1a" stroke-width="1.8"/><line x1="436.0" y1="150.0" x2="456.0" y2="150.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="436.0" y1="155.5" x2="456.0" y2="155.5" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="488.0" y1="146.4" x2="508.0" y2="146.4" stroke="#1a1a1a" stroke-width="1.8"/><line x1="488.0" y1="153.6" x2="508.0" y2="153.6" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="420" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="402.0" cy="145.0" r="2.3"/><circle cx="402.0" cy="155.0" r="2.3"/>
+<text x="472" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="524" y="158" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="519.0" cy="132.0" r="2.3"/><circle cx="529.0" cy="132.0" r="2.3"/><circle cx="542.0" cy="145.0" r="2.3"/><circle cx="542.0" cy="155.0" r="2.3"/>
+<path d="M395,124 H388 V176 H395" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M551,124 H558 V176 H551" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="562" y="136" font-size="20">−</text>
+<text x="30" y="248" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">III</text>
+<line x1="126.0" y1="234.5" x2="146.0" y2="234.5" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="240.0" x2="146.0" y2="240.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="126.0" y1="245.5" x2="146.0" y2="245.5" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="178.0" y1="240.0" x2="198.0" y2="240.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="110" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="92.0" cy="235.0" r="2.3"/><circle cx="92.0" cy="245.0" r="2.3"/>
+<text x="162" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="214" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="209.0" cy="222.0" r="2.3"/><circle cx="219.0" cy="222.0" r="2.3"/><circle cx="209.0" cy="258.0" r="2.3"/><circle cx="219.0" cy="258.0" r="2.3"/><circle cx="232.0" cy="235.0" r="2.3"/><circle cx="232.0" cy="245.0" r="2.3"/>
+<path d="M85,214 H78 V266 H85" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M241,214 H248 V266 H241" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="252" y="226" font-size="20">−</text>
+<text x="320" y="247" font-size="20" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">and</text>
+<line x1="436.0" y1="240.0" x2="456.0" y2="240.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="488.0" y1="234.5" x2="508.0" y2="234.5" stroke="#1a1a1a" stroke-width="1.8"/><line x1="488.0" y1="240.0" x2="508.0" y2="240.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="488.0" y1="245.5" x2="508.0" y2="245.5" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="420" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="402.0" cy="235.0" r="2.3"/><circle cx="402.0" cy="245.0" r="2.3"/><circle cx="415.0" cy="222.0" r="2.3"/><circle cx="425.0" cy="222.0" r="2.3"/><circle cx="415.0" cy="258.0" r="2.3"/><circle cx="425.0" cy="258.0" r="2.3"/>
+<text x="472" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="524" y="248" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">N</text>
+<circle cx="542.0" cy="235.0" r="2.3"/><circle cx="542.0" cy="245.0" r="2.3"/>
+<path d="M395,214 H388 V266 H395" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M551,214 H558 V266 H551" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="562" y="226" font-size="20">−</text>
+</g>
+</svg>

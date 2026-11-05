@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 370" width="300" height="370" role="img" aria-label="Empty MO energy-level diagram, bottom to top: σ1s, σ*1s, σ2s, σ*2s, two π2p, σ2p, two π*2p, σ*2p">
+<title>Empty MO energy-level diagram, bottom to top: σ1s, σ*1s, σ2s, σ*2s, two π2p, σ2p, two π*2p, σ*2p</title>
+<rect width="300" height="370" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="120" y1="40" x2="180" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="47" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">2p</tspan><tspan dy="-0.28em">​</tspan><tspan font-size="15" dy="-0.5em">*</tspan><tspan dy="0.5em">​</tspan></text>
+<line x1="82" y1="82" x2="142" y2="82" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="158" y1="82" x2="218" y2="82" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="89" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">π<tspan font-size="15" dy="0.28em">2p</tspan><tspan dy="-0.28em">​</tspan><tspan font-size="15" dy="-0.5em">*</tspan><tspan dy="0.5em">​</tspan></text>
+<line x1="120" y1="124" x2="180" y2="124" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="131" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">2p</tspan><tspan dy="-0.28em">​</tspan></text>
+<line x1="82" y1="166" x2="142" y2="166" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="158" y1="166" x2="218" y2="166" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="173" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">π<tspan font-size="15" dy="0.28em">2p</tspan><tspan dy="-0.28em">​</tspan></text>
+<line x1="120" y1="208" x2="180" y2="208" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="215" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">2s</tspan><tspan dy="-0.28em">​</tspan><tspan font-size="15" dy="-0.5em">*</tspan><tspan dy="0.5em">​</tspan></text>
+<line x1="120" y1="250" x2="180" y2="250" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="257" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">2s</tspan><tspan dy="-0.28em">​</tspan></text>
+<line x1="120" y1="292" x2="180" y2="292" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="299" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">1s</tspan><tspan dy="-0.28em">​</tspan><tspan font-size="15" dy="-0.5em">*</tspan><tspan dy="0.5em">​</tspan></text>
+<line x1="120" y1="334" x2="180" y2="334" stroke="#1a1a1a" stroke-width="2"/>
+<text x="235" y="341" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">σ<tspan font-size="15" dy="0.28em">1s</tspan><tspan dy="-0.28em">​</tspan></text>
+</g>
+</svg>

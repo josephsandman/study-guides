@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160" role="img" aria-label="SOCl2 Lewis structure: S with one lone pair, single bonds to O and two Cl">
+<title>SOCl2 Lewis structure: S with one lone pair, single bonds to O and two Cl</title>
+<rect width="260" height="160" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="130.0" y1="93.0" x2="130.0" y2="67.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="114.0" y1="110.0" x2="83.0" y2="110.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="146.0" y1="110.0" x2="177.0" y2="110.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="130" y="118" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<circle cx="125.0" cy="128.0" r="2.3"/><circle cx="135.0" cy="128.0" r="2.3"/>
+<text x="130" y="58" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="125.0" cy="32.0" r="2.3"/><circle cx="135.0" cy="32.0" r="2.3"/><circle cx="112.0" cy="45.0" r="2.3"/><circle cx="112.0" cy="55.0" r="2.3"/><circle cx="148.0" cy="45.0" r="2.3"/><circle cx="148.0" cy="55.0" r="2.3"/>
+<text x="60" y="118" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">Cl</text>
+<circle cx="35.0" cy="105.0" r="2.3"/><circle cx="35.0" cy="115.0" r="2.3"/><circle cx="55.0" cy="92.0" r="2.3"/><circle cx="65.0" cy="92.0" r="2.3"/><circle cx="55.0" cy="128.0" r="2.3"/><circle cx="65.0" cy="128.0" r="2.3"/>
+<text x="200" y="118" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">Cl</text>
+<circle cx="225.0" cy="105.0" r="2.3"/><circle cx="225.0" cy="115.0" r="2.3"/><circle cx="195.0" cy="92.0" r="2.3"/><circle cx="205.0" cy="92.0" r="2.3"/><circle cx="195.0" cy="128.0" r="2.3"/><circle cx="205.0" cy="128.0" r="2.3"/>
+</g>
+</svg>

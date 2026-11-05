@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" role="img" aria-label="Ball-and-stick model of SO2: a central S atom with two O atoms, bent at about 120°">
+<title>Ball-and-stick model of SO2: a central S atom with two O atoms, bent at about 120°</title>
+<rect width="300" height="200" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<defs><radialGradient id="gS" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff6b8"/><stop offset="0.55" stop-color="#e3c62f"/><stop offset="1" stop-color="#8a7410"/></radialGradient><radialGradient id="gO" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffb3b3"/><stop offset="0.55" stop-color="#d7263d"/><stop offset="1" stop-color="#7a0f1d"/></radialGradient><radialGradient id="gCl" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#e2ffc4"/><stop offset="0.55" stop-color="#6fbf3a"/><stop offset="1" stop-color="#2f6413"/></radialGradient></defs>
+<line x1="150" y1="140" x2="80.71796769724492" y2="100.0" stroke="#7d7d7d" stroke-width="11"/><line x1="150" y1="140" x2="80.71796769724492" y2="100.0" stroke="#d6d6d6" stroke-width="5"/>
+<line x1="150" y1="140" x2="219.28203230275508" y2="100.0" stroke="#7d7d7d" stroke-width="11"/><line x1="150" y1="140" x2="219.28203230275508" y2="100.0" stroke="#d6d6d6" stroke-width="5"/>
+<circle cx="80.71796769724492" cy="100.0" r="24" fill="url(#gO)" stroke="#333" stroke-width="1"/>
+<circle cx="219.28203230275508" cy="100.0" r="24" fill="url(#gO)" stroke="#333" stroke-width="1"/>
+<circle cx="150" cy="140" r="30" fill="url(#gS)" stroke="#333" stroke-width="1"/>
+</g>
+</svg>

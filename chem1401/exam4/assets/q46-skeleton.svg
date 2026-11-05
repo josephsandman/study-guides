@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 160" width="355" height="160" role="img" aria-label="Skeleton H–O–C–C–O–H with an O above each C, single lines only">
+<title>Skeleton H–O–C–C–O–H with an O above each C, single lines only</title>
+<rect width="355" height="160" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="56.0" y1="120.0" x2="79.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="111.0" y1="120.0" x2="134.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="166.0" y1="120.0" x2="189.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="221.0" y1="120.0" x2="244.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="276.0" y1="120.0" x2="299.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="150.0" y1="103.0" x2="150.0" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="205.0" y1="103.0" x2="205.0" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="40" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">H</text>
+
+<text x="95" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+
+<text x="150" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="205" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+
+<text x="260" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+
+<text x="315" y="128" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">H</text>
+
+<text x="150" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+
+<text x="205" y="68" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+
+</g>
+</svg>

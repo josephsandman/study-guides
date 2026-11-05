@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" width="280" height="320" role="img" aria-label="Ball-and-stick model of SCl4: S with one Cl straight above and one straight below, and two Cl angled out to the left">
+<title>Ball-and-stick model of SCl4: S with one Cl straight above and one straight below, and two Cl angled out to the left</title>
+<rect width="280" height="320" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<defs><radialGradient id="gS" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff6b8"/><stop offset="0.55" stop-color="#e3c62f"/><stop offset="1" stop-color="#8a7410"/></radialGradient><radialGradient id="gO" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffb3b3"/><stop offset="0.55" stop-color="#d7263d"/><stop offset="1" stop-color="#7a0f1d"/></radialGradient><radialGradient id="gCl" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#e2ffc4"/><stop offset="0.55" stop-color="#6fbf3a"/><stop offset="1" stop-color="#2f6413"/></radialGradient></defs>
+<line x1="170" y1="160" x2="75" y2="135" stroke="#7d7d7d" stroke-width="11"/><line x1="170" y1="160" x2="75" y2="135" stroke="#d6d6d6" stroke-width="5"/>
+<circle cx="75" cy="135" r="20" fill="url(#gCl)" stroke="#333" stroke-width="1"/>
+<line x1="170" y1="160" x2="170" y2="45" stroke="#7d7d7d" stroke-width="11"/><line x1="170" y1="160" x2="170" y2="45" stroke="#d6d6d6" stroke-width="5"/>
+<line x1="170" y1="160" x2="170" y2="275" stroke="#7d7d7d" stroke-width="11"/><line x1="170" y1="160" x2="170" y2="275" stroke="#d6d6d6" stroke-width="5"/>
+<circle cx="170" cy="45" r="21" fill="url(#gCl)" stroke="#333" stroke-width="1"/>
+<circle cx="170" cy="275" r="21" fill="url(#gCl)" stroke="#333" stroke-width="1"/>
+<line x1="170" y1="160" x2="95" y2="195" stroke="#7d7d7d" stroke-width="11"/><line x1="170" y1="160" x2="95" y2="195" stroke="#d6d6d6" stroke-width="5"/>
+<circle cx="170" cy="160" r="27" fill="url(#gS)" stroke="#333" stroke-width="1"/>
+<circle cx="95" cy="195" r="22" fill="url(#gCl)" stroke="#333" stroke-width="1"/>
+</g>
+</svg>
