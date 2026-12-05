@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 375" width="590" height="375" role="img" aria-label="Phase diagram, pressure P up and temperature T across. A curve rises from the origin through point C to point A. From A, a steep line rises to point D near the top, and a gentler curve rises to the right and ends at point B.">
+<title>Phase diagram, pressure P up and temperature T across. A curve rises from the origin through point C to point A. From A, a steep line rises to point D near the top, and a gentler curve rises to the right and ends at point B.</title>
+<rect width="590" height="375" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="70.0" y1="330.0" x2="70.0" y2="25.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="70.0" y1="330.0" x2="560.0" y2="330.0" stroke="#1a1a1a" stroke-width="2"/>
+<text x="40" y="170" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">P</text>
+<text x="330" y="362" font-size="22" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">T</text>
+<path d="M70 330 Q 140 300 195 268" fill="none" stroke="#1a1a1a" stroke-width="2.6"/>
+<path d="M195 268 Q 250 140 285 30" fill="none" stroke="#1a1a1a" stroke-width="2.6"/>
+<path d="M195 268 Q 380 250 480 112" fill="none" stroke="#1a1a1a" stroke-width="2.6"/>
+<circle cx="195" cy="268" r="6.5"/>
+<text x="173" y="279" font-size="21" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">A</text>
+<circle cx="480" cy="112" r="6.5"/>
+<text x="500" y="133" font-size="21" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">B</text>
+<circle cx="105" cy="313" r="6.5"/>
+<text x="99" y="302" font-size="21" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">C</text>
+<circle cx="278" cy="52" r="6.5"/>
+<text x="302" y="65" font-size="21" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">D</text>
+</g>
+</svg>

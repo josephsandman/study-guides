@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255" role="img" aria-label="Bracketed SO4 2− Lewis structure with a 2− charge: S in the centre with double bonds to the O above and below (two lone pairs each) and single bonds to the O on the left and right (three lone pairs each). No lone pairs on S.">
+<title>Bracketed SO4 2− Lewis structure with a 2− charge: S in the centre with double bonds to the O above and below (two lone pairs each) and single bonds to the O on the left and right (three lone pairs each). No lone pairs on S.</title>
+<rect width="320" height="255" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="146.4" y1="115.0" x2="146.4" y2="65.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="153.6" y1="115.0" x2="153.6" y2="65.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="153.6" y1="145.0" x2="153.6" y2="195.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="146.4" y1="145.0" x2="146.4" y2="195.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="135.0" y1="130.0" x2="85.0" y2="130.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="165.0" y1="130.0" x2="215.0" y2="130.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="150" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">S</text>
+<text x="150" y="58" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="150" y="218" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="70" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="230" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="132.0" cy="55.0" r="2.3"/><circle cx="132.0" cy="45.0" r="2.3"/>
+<circle cx="168.0" cy="45.0" r="2.3"/><circle cx="168.0" cy="55.0" r="2.3"/>
+<circle cx="132.0" cy="215.0" r="2.3"/><circle cx="132.0" cy="205.0" r="2.3"/>
+<circle cx="168.0" cy="205.0" r="2.3"/><circle cx="168.0" cy="215.0" r="2.3"/>
+<circle cx="65.0" cy="112.0" r="2.3"/><circle cx="75.0" cy="112.0" r="2.3"/>
+<circle cx="52.0" cy="135.0" r="2.3"/><circle cx="52.0" cy="125.0" r="2.3"/>
+<circle cx="75.0" cy="148.0" r="2.3"/><circle cx="65.0" cy="148.0" r="2.3"/>
+<circle cx="225.0" cy="112.0" r="2.3"/><circle cx="235.0" cy="112.0" r="2.3"/>
+<circle cx="248.0" cy="125.0" r="2.3"/><circle cx="248.0" cy="135.0" r="2.3"/>
+<circle cx="235.0" cy="148.0" r="2.3"/><circle cx="225.0" cy="148.0" r="2.3"/>
+<path d="M40 22 H30 V238 H40" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M260 22 H270 V238 H260" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="276" y="34" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+</svg>
