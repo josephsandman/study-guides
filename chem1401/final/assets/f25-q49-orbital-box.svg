@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 122" width="360" height="122" role="img" aria-label="Orbital box diagram: 1s box with a paired up and down arrow, 2s box with a pair, and three 2p boxes each holding a single up arrow.">
+<title>Orbital box diagram: 1s box with a paired up and down arrow, 2s box with a pair, and three 2p boxes each holding a single up arrow.</title>
+<rect width="360" height="122" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<rect x="30" y="24" width="42" height="46" fill="none" stroke="#1a1a1a" stroke-width="1.8"/><line x1="44.0" y1="62.0" x2="44.0" y2="37.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M44.0 32.0 L39.5 41.0 L48.5 41.0 Z"/><line x1="58.0" y1="32.0" x2="58.0" y2="56.6" stroke="#1a1a1a" stroke-width="1.8"/><path d="M58.0 62.0 L53.5 53.0 L62.5 53.0 Z"/>
+<text x="51" y="102" font-size="21" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">1s</text>
+<rect x="110" y="24" width="42" height="46" fill="none" stroke="#1a1a1a" stroke-width="1.8"/><line x1="124.0" y1="62.0" x2="124.0" y2="37.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M124.0 32.0 L119.5 41.0 L128.5 41.0 Z"/><line x1="138.0" y1="32.0" x2="138.0" y2="56.6" stroke="#1a1a1a" stroke-width="1.8"/><path d="M138.0 62.0 L133.5 53.0 L142.5 53.0 Z"/>
+<text x="131" y="102" font-size="21" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">2s</text>
+<rect x="200" y="24" width="126" height="46" fill="none" stroke="#1a1a1a" stroke-width="1.8"/><line x1="221.0" y1="62.0" x2="221.0" y2="37.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M221.0 32.0 L216.5 41.0 L225.5 41.0 Z"/><line x1="242.0" y1="24.0" x2="242.0" y2="70.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="263.0" y1="62.0" x2="263.0" y2="37.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M263.0 32.0 L258.5 41.0 L267.5 41.0 Z"/><line x1="284.0" y1="24.0" x2="284.0" y2="70.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="305.0" y1="62.0" x2="305.0" y2="37.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M305.0 32.0 L300.5 41.0 L309.5 41.0 Z"/>
+<text x="263" y="102" font-size="21" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">2p</text>
+</g>
+</svg>

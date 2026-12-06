@@ -1,0 +1,3050 @@
+{
+  "superTitle": "Chem 1401 — Final Exam",
+  "title": "Cumulative Review: Past Finals",
+  "description": "Flashcards and every question from the Fall 2025, Spring 2025, and Spring 2022 finals, sorted by topic.",
+  "images": [
+    {
+      "id": "f25-q06",
+      "file": "assets/f25-q06-orbital-box.svg",
+      "alt": "Orbital box diagram: [Ar], then five 3d boxes each holding a paired up and down arrow, one 4s box with a pair, and three 4p boxes: the first two hold pairs and the third holds a single up arrow."
+    },
+    {
+      "id": "f25-q19",
+      "file": "assets/f25-q19-so2.svg",
+      "alt": "Four bent SO2 Lewis structures, each with one lone pair on S. (1) O–S–O, both single bonds, three lone pairs on each O. (2) O=S–O: the double-bonded O has two lone pairs, the single-bonded O has three. (3) O=S=O, two double bonds, two lone pairs on each O. (4) O–S=O: the single-bonded O has three lone pairs, the double-bonded O has two."
+    },
+    {
+      "id": "f25-q22",
+      "file": "assets/f25-q22-ball-and-stick.svg",
+      "alt": "Ball-and-stick model of one discrete molecule, CH3COOH: a C bonded to three H atoms and to a second C; the second C has a double bond to an O and a single bond to an O that carries an H."
+    },
+    {
+      "id": "f25-q26",
+      "file": "assets/f25-q26-mo.svg",
+      "alt": "Valence molecular orbital diagram, bottom to top: σ2s holds a pair, σ*2s holds a pair, the two π2p orbitals each hold a pair, and σ2p, both π*2p and σ*2p are empty. 8 valence electrons in all."
+    },
+    {
+      "id": "f25-q49",
+      "file": "assets/f25-q49-orbital-box.svg",
+      "alt": "Orbital box diagram: 1s box with a paired up and down arrow, 2s box with a pair, and three 2p boxes each holding a single up arrow."
+    },
+    {
+      "id": "s25-q15",
+      "file": "assets/s25-q15-co2.svg",
+      "alt": "Five CO2 Lewis structures. a: O–C=O with three lone pairs on each O and one on C. b: O=C=O with two lone pairs on each O and none on C. c: O=C=O with two lone pairs on each O and two on C. d: O=C=O with three lone pairs on each O and two on C. e: O–C–O with three lone pairs on each O and none on C."
+    },
+    {
+      "id": "s25-q45",
+      "file": "assets/s25-q45-pentyne.svg",
+      "alt": "Structural formula with every bond drawn: H3C–CH2–C≡C–CH3. Five carbons in a row; the first carbon has three H atoms, the second has two, the third and fourth are joined by a triple bond, and the fifth has three H atoms."
+    },
+    {
+      "id": "s22-q04",
+      "file": "assets/s22-q04-carbonate.svg",
+      "alt": "Five bracketed CO3 2− structures. A: C double-bonded to a top O with two lone pairs and single-bonded to two lower O atoms with three lone pairs each. B: a four-membered ring, C bonded to two O atoms that are both bonded to the third O. C: like A, but each lower O has two lone pairs and one single unpaired dot. D: C double-bonded to two upper O atoms with two lone pairs each and single-bonded to a lower O with three lone pairs. E: C single-bonded to all three O atoms, each with three lone pairs."
+    },
+    {
+      "id": "s22-q09",
+      "file": "assets/s22-q09-linear.svg",
+      "alt": "Three X=A=X structures, each with two double bonds. I: no lone pairs on A. II: two lone pairs on A. III: three lone pairs on A."
+    },
+    {
+      "id": "s22-q14",
+      "file": "assets/s22-q14-phase.svg",
+      "alt": "Phase diagram, pressure P up and temperature T across. A curve rises from the origin through point C to point A. From A, a steep line rises to point D near the top, and a gentler curve rises to the right and ends at point B."
+    },
+    {
+      "id": "s22-q14-labelled",
+      "file": "assets/s22-q14-phase-labelled.svg",
+      "show": "answer",
+      "caption": "The same diagram with its regions and points named.",
+      "alt": "The phase diagram labelled: solid region on the upper left, liquid region between the two upper lines, gas region below. A is the triple point, B (where the liquid–gas line ends) is the critical point, C lies on the solid–gas line, and D lies on the solid–liquid line."
+    },
+    {
+      "id": "s22-q16",
+      "file": "assets/s22-q16-sulfate.svg",
+      "alt": "Bracketed SO4 2− Lewis structure with a 2− charge: S in the centre with double bonds to the O above and below (two lone pairs each) and single bonds to the O on the left and right (three lone pairs each). No lone pairs on S."
+    },
+    {
+      "id": "s22-q31",
+      "file": "assets/s22-q31-chromium.svg",
+      "alt": "Four orbital-filling diagrams, each starting with [Ar]. A: 4s holds two up arrows; 3d has four single up arrows and one empty orbital. B: 4s holds a paired up and down arrow; 3d has four single up arrows and one empty orbital. C: 4s holds one up arrow; 3d has five single up arrows. D: 4s holds a pair; 3d has one pair, two single up arrows and two empty orbitals."
+    },
+    {
+      "id": "s22-q36",
+      "file": "assets/s22-q36-hf-table.svg",
+      "alt": "Table of standard enthalpies of formation in kJ/mol: H2O(l) −286, NO(g) 90, NO2(g) 34, HNO3(aq) −207, NH3(g) −46."
+    }
+  ],
+  "sections": [
+    {
+      "id": "measure",
+      "name": "Measurement, units, and significant figures"
+    },
+    {
+      "id": "matter",
+      "name": "Matter, atoms, and the periodic table"
+    },
+    {
+      "id": "naming",
+      "name": "Ions, formulas, and nomenclature"
+    },
+    {
+      "id": "stoich",
+      "name": "Moles, stoichiometry, and formulas"
+    },
+    {
+      "id": "reactions",
+      "name": "Aqueous reactions, solutions, and redox"
+    },
+    {
+      "id": "gases",
+      "name": "Gases and kinetic molecular theory"
+    },
+    {
+      "id": "thermo",
+      "name": "Thermochemistry"
+    },
+    {
+      "id": "quantum",
+      "name": "Light, quantum numbers, and electron configurations"
+    },
+    {
+      "id": "trends",
+      "name": "Periodic trends"
+    },
+    {
+      "id": "lewis",
+      "name": "Lewis structures, resonance, and polarity"
+    },
+    {
+      "id": "shapes",
+      "name": "Molecular shapes and bonding theories"
+    },
+    {
+      "id": "imf",
+      "name": "Intermolecular forces and phases"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fc-01",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "Density",
+      "answer": "*d* = *m*/*V*, so *V* = *m*/*d* and *m* = *d* × *V*. Mass does not change when a substance changes phase, so 325 g of water stays 325 g as ice; ice is less dense (0.917 g/mL), so the same mass takes up more volume (354 mL)."
+    },
+    {
+      "id": "fc-02",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "Dimensional analysis",
+      "answer": "Multiply by conversion factors written so the unit you don't want cancels: 27.0 mi/gal × (1 km / 0.621 mi) × (1 gal / 4 qt) × (1.057 qt / 1 L) = 11.5 km/L. Check that every unit except the one you want cancels."
+    },
+    {
+      "id": "fc-03",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "Metric prefixes",
+      "answer": "k = 10^3, c = 10^{-2}, m = 10^{-3}, μ = 10^{-6}, n = 10^{-9}. 1 kg = 1000 g = 1,000,000 mg. 1 g = 10^9 ng, so 0.135 g = 1.35 × 10^8 ng."
+    },
+    {
+      "id": "fc-04",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "SI base units",
+      "answer": "Mass: **kilogram** (not the gram). Length: meter. Time: second. Temperature: kelvin. Amount: mole. Also the ampere and the candela."
+    },
+    {
+      "id": "fc-05",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "Significant figures in × and ÷",
+      "answer": "The answer keeps as many sig figs as the measurement with the **fewest**. 6.3 × 3.25 = 20.475 → 2 sig figs → \"20.\" The decimal point after 20 shows the zero is significant."
+    },
+    {
+      "id": "fc-06",
+      "type": "flashcard",
+      "section": "measure",
+      "prompt": "Speed, distance, and time",
+      "answer": "speed = distance ÷ time, so time = distance ÷ speed. Put both in the same units first: 3944 km = 3.944 × 10^6 m; ÷ 481 m/s = 8.20 × 10^3 s; ÷ 3600 s/h = 2.28 h."
+    },
+    {
+      "id": "fc-07",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Elements, compounds, and mixtures",
+      "answer": "Element: one kind of atom; cannot be broken into simpler substances. Compound: two or more elements in a fixed ratio by mass (a pure compound always has the same mass percentages). Homogeneous mixture (solution): uniform throughout. Heterogeneous mixture: visibly non-uniform, like sand + salt + water."
+    },
+    {
+      "id": "fc-08",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Atom, molecule, ion",
+      "answer": "Atom: smallest unit of an element. Molecule: atoms held together by covalent bonds; the smallest unit of a substance like sugar or water that still has its chemical properties. Ion: an atom or group of atoms with a charge."
+    },
+    {
+      "id": "fc-09",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Protons, neutrons, electrons",
+      "answer": "Atomic number *Z* = protons. Neutrons = mass number − *Z*. Electrons in a neutral atom = *Z*; in an ion, electrons = *Z* − charge. ^{37}_{17}Cl: 17 p, 20 n, 17 e. Pb^{4+}: 82 − 4 = 78 e. Ca^{2+}: 20 − 2 = 18 e."
+    },
+    {
+      "id": "fc-10",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Isotopes",
+      "answer": "Atoms of the same element (same number of **protons**) with different numbers of **neutrons**, so different mass numbers. Chlorine-35 and chlorine-37 are isotopes."
+    },
+    {
+      "id": "fc-11",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Physical vs. chemical changes",
+      "answer": "A chemical change makes a new substance: aluminum reacting with air to form an oxide layer, burning, rusting. Physical properties are measured without changing the substance: melting point, density, conductivity, mass, volume."
+    },
+    {
+      "id": "fc-12",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Families of the periodic table",
+      "answer": "1A: alkali metals (Li, Na, K). 2A: alkaline earth metals (Ca, Ba). 7A: halogens (F, Cl). 8A: noble gases (He, Ar). B groups: transition metals. Aluminum is in group 3A, a main-group metal, **not** a transition element."
+    },
+    {
+      "id": "fc-13",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Same group, similar properties",
+      "answer": "Elements in the same vertical group have the same valence-electron configuration, so they behave alike. Na, Li, and K (all *ns*^1) are similar; Na, Mg, Al (one period) are not."
+    },
+    {
+      "id": "fc-14",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Metals, nonmetals, metalloids",
+      "answer": "**Most** elements are metals: everything left of the staircase line except H. Nonmetals are upper right; metalloids (B, Si, Ge, As, Sb, Te) sit along the line."
+    },
+    {
+      "id": "fc-15",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Molecular vs. ionic pictures",
+      "answer": "A drawing of discrete molecules (a ball-and-stick model with countable atoms) shows a covalent (molecular) compound. An extended repeating lattice of + and − ions shows an ionic compound."
+    },
+    {
+      "id": "fc-16",
+      "type": "flashcard",
+      "section": "matter",
+      "prompt": "Symbols that are easy to mix up",
+      "answer": "Mg magnesium, Mn manganese. Si silicon, Sn tin. P phosphorus, K potassium. C carbon, Cu copper. Ag silver, Au gold. Na sodium."
+    },
+    {
+      "id": "fc-17",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Charges of main-group ions",
+      "answer": "Group 1A: +1. Group 2A: +2 (Ca^{2+}). Al: +3. N, P: −3. O, S: −2. Halogens: −1. Main-group metals have one charge, so Ca^{1+}, Ca^{3+}, and Ca_2O_3 are wrong."
+    },
+    {
+      "id": "fc-18",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Writing ionic formulas",
+      "answer": "Use the charges to balance to zero, then reduce: Al^{3+} + O^{2-} → Al_2O_3. Use parentheses for more than one polyatomic ion: Al^{3+} + CO_3^{2-} → Al_2(CO_3)_3; Cr^{3+} + SO_4^{2-} → Cr_2(SO_4)_3; NH_4^+ + PO_4^{3-} → (NH_4)_3PO_4."
+    },
+    {
+      "id": "fc-19",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Polyatomic ions to know",
+      "answer": "NH_4^+ ammonium, OH^- hydroxide, CN^- cyanide, NO_3^- nitrate, NO_2^- nitrite, CO_3^{2-} carbonate, SO_4^{2-} sulfate, SO_3^{2-} sulfite, PO_4^{3-} phosphate, HPO_4^{2-} hydrogen phosphate, ClO_3^- chlorate, ClO_4^- perchlorate, CH_3COO^- acetate."
+    },
+    {
+      "id": "fc-20",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "-ide vs. -ite vs. -ate",
+      "answer": "-ide is a single-element anion: S^{2-} sulfide, P^{3-} phosphide. -ate and -ite are oxyanions; -ate has one more O: SO_4^{2-} sulfate, SO_3^{2-} sulfite. So Fe_2(SO_4)_3 is iron(III) sulf**ate**, and CaHPO_4 is calcium hydrogen phosph**ate**."
+    },
+    {
+      "id": "fc-21",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Transition-metal names (Stock system)",
+      "answer": "The Roman numeral is the metal's charge, found from the anion: FeSO_4 → SO_4^{2-}, so Fe^{2+}, iron(II) sulfate. MnO_2 → 2 O^{2-} = −4, so Mn^{4+}, manganese(IV) oxide. Fe_2O_3 → 3 O^{2-} = −6 over 2 Fe, so Fe^{3+}."
+    },
+    {
+      "id": "fc-22",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Hydrates",
+      "answer": "The dot shows waters of crystallization, named with a Greek prefix + \"hydrate\": NiCl_2·6H_2O is nickel(II) chloride hexahydrate."
+    },
+    {
+      "id": "fc-23",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Binary molecular compounds",
+      "answer": "Two nonmetals: Greek prefixes for both (mono-, di-, tri-, tetra-, penta-, hexa-); drop mono- on the first element. N_2O_4: dinitrogen tetroxide. CI_4: carbon tetraiodide. Roman numerals are only for metal ions."
+    },
+    {
+      "id": "fc-24",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Naming acids",
+      "answer": "Binary acids: hydro-＿＿-ic acid: HCl hydrochloric, HI hydroiodic. Oxyacids: -ate ion → -ic acid, -ite ion → -ous acid: HNO_3 nitric, H_2SO_4 sulfuric, HClO_4 perchloric. CH_3CO_2H is acetic acid."
+    },
+    {
+      "id": "fc-25",
+      "type": "flashcard",
+      "section": "naming",
+      "prompt": "Ionic vs. molecular compounds",
+      "answer": "Metal + nonmetal (or a polyatomic ion) → ionic: CaF_2, NaCl. Nonmetals only → molecular (covalent): SiCl_4, BF_3, PCl_5, CH_3OCH_3. Ammonium, NH_4^+, is the one common polyatomic cation; it acts like a group 1A metal ion."
+    },
+    {
+      "id": "fc-26",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Mass, moles, and particles",
+      "answer": "grams ÷ molar mass = moles; moles × molar mass = grams; moles × 6.022 × 10^{23} = particles. 0.25 mol Zn × 65.38 g/mol = 16 g. 3.2 g Cu ÷ 63.55 g/mol × 6.022 × 10^{23} = 3.03 × 10^{22} atoms."
+    },
+    {
+      "id": "fc-27",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Molar mass",
+      "answer": "Add the atomic masses, each times its subscript. NH_4NO_3: 2(14.01) + 4(1.008) + 3(16.00) = 80.05 g/mol (count **both** N atoms). K_2Cr_2O_7: 2(39.10) + 2(52.00) + 7(16.00) = 294.2 g/mol."
+    },
+    {
+      "id": "fc-28",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Balancing equations",
+      "answer": "Change only coefficients, never subscripts. Balance elements that appear in one compound on each side first, free elements (O_2, H_2, Cl_2) last, then clear fractions. 2NH_4NO_3 → 2N_2 + O_2 + 4H_2O; 2NaOH + Cl_2 → NaOCl + NaCl + H_2O; 2Al + 6H_2O → 2Al(OH)_3 + 3H_2."
+    },
+    {
+      "id": "fc-29",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Balancing combustion",
+      "answer": "Balance C with CO_2, H with H_2O, then O with O_2; double everything if O_2 comes out as a fraction. C_3H_8 + 5O_2 → 3CO_2 + 4H_2O. CH_3OH + 3/2 O_2 → CO_2 + 2H_2O, doubled to 2, 3, 2, 4."
+    },
+    {
+      "id": "fc-30",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Writing an equation from words",
+      "answer": "Write correct formulas first, then balance. Seven elements are diatomic as elements: H_2, N_2, O_2, F_2, Cl_2, Br_2, I_2. Calcium + chlorine: Ca(s) + Cl_2(g) → CaCl_2(s)."
+    },
+    {
+      "id": "fc-31",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Mass-to-mass stoichiometry",
+      "answer": "g A → mol A (÷ molar mass) → mol B (× coefficient ratio B/A) → g B (× molar mass). 5.50 g C_6H_{14} ÷ 86.18 × (12 CO_2 / 2 C_6H_{14}) × 44.01 = 16.9 g CO_2."
+    },
+    {
+      "id": "fc-32",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Limiting reactant",
+      "answer": "Work out how much product each reactant could make; the one that makes **less** is limiting and sets the yield. 0.45 mol Fe could make 0.225 mol Fe_2O_3, 0.30 mol O_2 only 0.20 mol, so O_2 limits: 0.20 mol."
+    },
+    {
+      "id": "fc-33",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Percent yield",
+      "answer": "% yield = actual ÷ theoretical × 100. Theoretical yield comes from stoichiometry on the limiting reactant; actual yield is given. Run it backwards to find actual: actual = theoretical × % yield ÷ 100."
+    },
+    {
+      "id": "fc-34",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Empirical formula from percent composition",
+      "answer": "Assume 100 g so percents become grams. Convert each to moles, divide by the smallest, and multiply to clear decimals: ×2 for .5, ×3 for .33 or .67. 40.92% C, 4.58% H, 54.50% O → 3.41 : 4.54 : 3.41 = 1 : 1.33 : 1 → ×3 → C_3H_4O_3."
+    },
+    {
+      "id": "fc-35",
+      "type": "flashcard",
+      "section": "stoich",
+      "prompt": "Molecular formula",
+      "answer": "Divide the molar mass by the empirical-formula mass to get a whole number *n*, then multiply the subscripts by *n*. C_3H_5 is 41.07 g/mol; 82.1 ÷ 41.07 = 2, so cyclohexene is C_6H_{10}."
+    },
+    {
+      "id": "fc-36",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Precipitation reactions",
+      "answer": "Two aqueous solutions swap partners and one product is an insoluble solid (s). The net ionic equation keeps only the ions that make the solid: 3Fe^{2+}(aq) + 2PO_4^{3-}(aq) → Fe_3(PO_4)_2(s). AgNO_3 + HCl → AgCl(s) is one too."
+    },
+    {
+      "id": "fc-37",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Solubility rules",
+      "answer": "Always soluble: group 1A ions (Li^+, Na^+, K^+), NH_4^+, NO_3^-, acetate. Chlorides are soluble except with Ag^+, Pb^{2+}, Hg_2^{2+}. Sulfates are soluble except with Ba^{2+}, Pb^{2+}, Ca^{2+}, Sr^{2+}. Hydroxides, carbonates, phosphates, and sulfides are mostly insoluble. PbI_2 and Cu(OH)_2 precipitate; LiCl + (NH_4)_2SO_4 gives only soluble products, so no reaction."
+    },
+    {
+      "id": "fc-38",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Gas-forming reactions",
+      "answer": "Sulfide + acid → H_2S gas: K_2S + 2HCl → H_2S(g) + 2KCl. Carbonate or bicarbonate + acid → CO_2(g) + H_2O."
+    },
+    {
+      "id": "fc-39",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Acid–base neutralization",
+      "answer": "Acid + base → salt + water. The salt is the cation from the base with the anion from the acid: 2HNO_3 + Ca(OH)_2 → 2H_2O + Ca(NO_3)_2. HNO_3 + KOH → KNO_3 + H_2O."
+    },
+    {
+      "id": "fc-40",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Spectator ions and net ionic equations",
+      "answer": "Write strong electrolytes as ions, then cancel the ions that appear unchanged on both sides (spectators). KOH + HNO_3: K^+ and NO_3^- are spectators; the net ionic equation is H^+ + OH^- → H_2O."
+    },
+    {
+      "id": "fc-41",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Oxidation-number rules",
+      "answer": "Element by itself: 0. Monatomic ion: its charge. O: −2 (usually). H: +1 with nonmetals. F: −1. All the numbers add up to the overall charge. H_2SO_4: 2(+1) + S + 4(−2) = 0, so S = +6."
+    },
+    {
+      "id": "fc-42",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Recognizing a redox reaction",
+      "answer": "Something's oxidation number changes. Shortcut: a free element on either side (Zn(s), O_2, Cl_2) almost always means redox. Zn + CuCl_2 → ZnCl_2 + Cu and 5Fe^{2+} + MnO_4^- + 8H^+ → 5Fe^{3+} + Mn^{2+} + 4H_2O are redox; precipitation and acid–base reactions are not."
+    },
+    {
+      "id": "fc-43",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Oxidized vs. reduced",
+      "answer": "OIL RIG: Oxidation Is Loss of electrons (oxidation number goes up), Reduction Is Gain (it goes down). In 3Na_2S + 8H^+ + 2NO_3^- → 3S + 2NO + …, S goes from −2 to 0, so Na_2S is oxidized; N goes from +5 to +2, so NO_3^- is reduced."
+    },
+    {
+      "id": "fc-44",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Combustion reactions",
+      "answer": "A fuel burns in O_2; hydrocarbons give CO_2 and H_2O: CH_4 + 2O_2 → CO_2 + 2H_2O. Combustion is always redox: carbon is oxidized (−3 → +4 in ethane) and oxygen is reduced (0 → −2)."
+    },
+    {
+      "id": "fc-45",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Molarity",
+      "answer": "*M* = moles of solute ÷ liters of solution. Rearranged: mol = *M* × *V*, *V* = mol ÷ *M*. 22.5 g sucrose ÷ 342.3 g/mol ÷ 0.0355 L = 1.85 M. Convert mL to L."
+    },
+    {
+      "id": "fc-46",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Dilution",
+      "answer": "*M*_1*V*_1 = *M*_2*V*_2 (moles of solute stay the same). To make 500. mL of 0.1 M NaOH from 3.00 M: *V*_1 = (0.1)(500.)/3.00 = 16.7 mL."
+    },
+    {
+      "id": "fc-47",
+      "type": "flashcard",
+      "section": "reactions",
+      "prompt": "Solution stoichiometry (titration)",
+      "answer": "*M* × *V* gives moles of the known; use the coefficient ratio to get moles of the unknown; divide by its molarity for volume. 3Ca(OH)_2 + 2H_3PO_4: 3.75 × 10^{-5} mol Ca(OH)_2 × 2/3 = 2.50 × 10^{-5} mol H_3PO_4 ÷ 0.00300 M = 8.33 mL."
+    },
+    {
+      "id": "fc-48",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Ideal gas law",
+      "answer": "*PV* = *nRT*, with *R* = 0.08206 L·atm/(mol·K), *P* in atm, *V* in L, and *T* in **kelvin** (°C + 273.15). Solve for whatever is missing; to get °C at the end, subtract 273."
+    },
+    {
+      "id": "fc-49",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Molar volume at STP",
+      "answer": "At STP (0 °C, 1 atm) one mole of any ideal gas occupies 22.4 L. Moles = liters ÷ 22.4 L/mol."
+    },
+    {
+      "id": "fc-50",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Charles's law and the combined gas law",
+      "answer": "*P*_1*V*_1/*T*_1 = *P*_2*V*_2/*T*_2, with *T* in kelvin; drop whatever is held constant. At constant *P*, *V*_1/*T*_1 = *V*_2/*T*_2: 3.00 L × 273 K / 310 K = 2.64 L."
+    },
+    {
+      "id": "fc-51",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Kinetic molecular theory",
+      "answer": "Gas particles: have negligible volume, move in constant random straight-line motion, have elastic collisions, and neither attract nor repel. Pressure comes from collisions with the container walls. Average kinetic energy depends **only** on temperature (in K)."
+    },
+    {
+      "id": "fc-52",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Root-mean-square speed",
+      "answer": "*u*_{rms} = √(3*RT*/*M*) with *R* = 8.314 J/(mol·K), *T* in K, and *M* in **kg/mol**. N_2 at 25 °C: √(3 × 8.314 × 298 / 0.02802) = 515 m/s."
+    },
+    {
+      "id": "fc-53",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Dalton's law and mole fraction",
+      "answer": "Each gas's partial pressure = its mole fraction × total pressure: *P*_A = *X*_A*P*_{total}, *X*_A = *n*_A/*n*_{total}. 2.0 mol He out of 7.0 mol total at 2.6 atm: (2.0/7.0)(2.6) = 0.74 atm."
+    },
+    {
+      "id": "fc-54",
+      "type": "flashcard",
+      "section": "gases",
+      "prompt": "Finding the amount of gas",
+      "answer": "To get moles of a collected gas from *n* = *PV*/*RT*, you need its pressure, volume, **and** temperature."
+    },
+    {
+      "id": "fc-55",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Sign conventions for *q* and Δ*H*",
+      "answer": "System absorbs heat: *q* > 0, Δ*H* positive, **endothermic**. System releases heat: *q* < 0, Δ*H* negative, **exothermic**."
+    },
+    {
+      "id": "fc-56",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "First law: Δ*E* = *q* + *w*",
+      "answer": "Heat in (+*q*) and work done on the system (+*w*) raise its energy; heat lost and work done by the system are negative. *q* = +56 kJ, *w* = −22 kJ: Δ*E* = +34 kJ. Loses 50 J of heat, 150 J of work done on it: Δ*E* = −50 + 150 = +100 J."
+    },
+    {
+      "id": "fc-57",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Phase changes: endothermic or exothermic?",
+      "answer": "Melting, vaporizing, and subliming (s → g, like dry ice, CO_2(s) → CO_2(g)) absorb heat: endothermic, *q* > 0. Freezing, condensing, and deposition release heat: exothermic."
+    },
+    {
+      "id": "fc-58",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Reading a temperature change",
+      "answer": "If a reaction in solution makes the mixture **warmer**, it released heat into the solution: exothermic (Δ*H* < 0). If the mixture gets colder, the reaction absorbed heat: endothermic."
+    },
+    {
+      "id": "fc-59",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "*q* = *mc*Δ*T*",
+      "answer": "Heat = mass × specific heat × temperature change. Water: *c* = 4.184 J/(g·°C). To identify a metal, solve *c* = *q*/(*m*Δ*T*) and match: 878 J/(50 g × 45.6 °C) = 0.385 J/(g·K) → copper."
+    },
+    {
+      "id": "fc-60",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Calorimeter",
+      "answer": "The instrument that measures heat flow. A reaction or dissolving happens inside an insulated container, and the temperature change of the contents gives *q*."
+    },
+    {
+      "id": "fc-61",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Thermochemical stoichiometry",
+      "answer": "Δ*H* belongs to the equation **as written**, for the moles shown by the coefficients. Scale it: if 0.750 mol CH_4 releases 531 kJ, then 2 mol CH_4 releases 1416 kJ, so Δ*H* = −1.42 × 10^3 kJ for 2CH_4 + 3Cl_2 → …."
+    },
+    {
+      "id": "fc-62",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Δ*H*°_{rxn} from heats of formation",
+      "answer": "Δ*H*°_{rxn} = Σ*n*Δ*H*°_f(products) − Σ*n*Δ*H*°_f(reactants). Multiply each by its coefficient. Elements in their standard state (O_2(g), Fe(s)) have Δ*H*°_f = 0, so you never need a value for O_2."
+    },
+    {
+      "id": "fc-63",
+      "type": "flashcard",
+      "section": "thermo",
+      "prompt": "Hess's law",
+      "answer": "Add equations to get the target. Reverse an equation → change the sign of Δ*H*. Multiply an equation → multiply Δ*H* by the same number. Cancel species that appear on both sides."
+    },
+    {
+      "id": "fc-64",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Wavelength and frequency",
+      "answer": "*c* = λν, so ν = *c*/λ, with *c* = 2.998 × 10^8 m/s. Convert λ to meters first: 5.49 nm = 5.49 × 10^{-9} m; ν = 5.46 × 10^{16} s^{-1}."
+    },
+    {
+      "id": "fc-65",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "de Broglie wavelength",
+      "answer": "λ = *h*/(*mv*), *h* = 6.626 × 10^{-34} J·s, *m* in kg, *v* in m/s. A 2.0-kg object at 50 m/s: λ = 6.6 × 10^{-36} m, far too small to notice for everyday objects."
+    },
+    {
+      "id": "fc-66",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "The four quantum numbers",
+      "answer": "*n* = 1, 2, 3, … (shell). *l* = 0 to *n* − 1 (0 = *s*, 1 = *p*, 2 = *d*, 3 = *f*). *m_l* = −*l* to +*l*. *m_s* = +½ or −½. A *d* electron must have *l* = 2, so *m_l* can only be −2 to +2."
+    },
+    {
+      "id": "fc-67",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Orbitals in each subshell",
+      "answer": "*s*: 1 orbital. *p*: 3. *d*: 5. *f*: 7. Each holds 2 electrons, so *s* 2, *p* 6, *d* 10, *f* 14. The only subshell with exactly one orbital is an *s* (like 4*s*)."
+    },
+    {
+      "id": "fc-68",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Reading an orbital box diagram",
+      "answer": "Count all electrons (including the noble-gas core) to name the element: 1*s*^2 2*s*^2 2*p*^3 = 7 electrons = N. For an unpaired electron, *n* and *l* come from the subshell label (4*p* → *n* = 4, *l* = 1), *m_l* is any of that subshell's values, and an up arrow is *m_s* = +½."
+    },
+    {
+      "id": "fc-69",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Pauli and Hund",
+      "answer": "Pauli: two electrons in the same orbital must have opposite spins (↑↓, never ↑↑). Hund: fill each orbital of a subshell singly, with parallel spins, before pairing (2*p*^3 is ↑ ↑ ↑)."
+    },
+    {
+      "id": "fc-70",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Electron configurations of ions",
+      "answer": "Anions add electrons: P^{3-} has 18 = 1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^6, the same as Ar. Transition-metal cations lose 4*s* electrons **first**: Cr is [Ar]4*s*^1 3*d*^5, so Cr^{2+} is [Ar]3*d*^4. Fe^{3+} and Mn^{2+} are 3*d*^5; V^{3+} is 3*d*^2."
+    },
+    {
+      "id": "fc-71",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Exceptions: Cr and Cu",
+      "answer": "A half-filled or filled *d* subshell is extra stable, so one 4*s* electron moves into 3*d*: Cr = [Ar]4*s*^1 3*d*^5 (six unpaired electrons), Cu = [Ar]4*s*^1 3*d*^{10}. Zn is regular: [Ar]4*s*^2 3*d*^{10}."
+    },
+    {
+      "id": "fc-72",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Valence electrons",
+      "answer": "For main-group elements, the group number (A system) = valence electrons, the *s* and *p* electrons in the outermost shell. Ge is in group 4A: 4*s*^2 4*p*^2 = 4 valence electrons (the filled 3*d* doesn't count)."
+    },
+    {
+      "id": "fc-73",
+      "type": "flashcard",
+      "section": "quantum",
+      "prompt": "Molybdenum's *d* electrons",
+      "answer": "Mo is in period 5, group 6: [Kr]5*s*^1 4*d*^5. Its valence *d* electrons are 4*d*: *n* = 4, *l* = 2, *m_l* from −2 to +2. A *d* subshell is always one shell behind the period (period 5 → 4*d*)."
+    },
+    {
+      "id": "fc-74",
+      "type": "flashcard",
+      "section": "trends",
+      "prompt": "Atomic radius trend",
+      "answer": "Increases **down** a group (more shells) and **decreases** left to right across a period (more protons pull the same shell in). Largest atoms are bottom left. K > Ca > Ge > As > Kr; among Ca, Se, S, Li the largest is Ca."
+    },
+    {
+      "id": "fc-75",
+      "type": "flashcard",
+      "section": "trends",
+      "prompt": "Ionic radius",
+      "answer": "Cations are smaller than their atoms; anions are larger. In an isoelectronic series (same electrons), more protons → smaller: K^+ < Cl^- < P^{3-} (18 e each). An extra shell beats everything: Na^+ (10 e) is smaller than K^+; Br^- (36 e) is larger than K^+ or Ca^{2+}. A higher positive charge is smaller: Ca^{2+} < Ca^+."
+    },
+    {
+      "id": "fc-76",
+      "type": "flashcard",
+      "section": "trends",
+      "prompt": "Electron affinity",
+      "answer": "The energy change when a gaseous atom gains an electron. Nonmetals, especially the halogens, release the most energy (most negative): Cl(g) + e^- → Cl^-(g). Noble gases, group 2A, and anions (Cl^- + e^- → Cl^{2-}) do not want one: adding it costs energy. S is much more favorable than N, Ne, or Ca."
+    },
+    {
+      "id": "fc-77",
+      "type": "flashcard",
+      "section": "trends",
+      "prompt": "Ionization energy",
+      "answer": "The energy to remove an electron from a gaseous atom. First ionization of calcium: Ca(g) → Ca^+(g) + e^-. Ionization energy increases up a group and across a period, the opposite of atomic radius."
+    },
+    {
+      "id": "fc-78",
+      "type": "flashcard",
+      "section": "trends",
+      "prompt": "Which elements attract electrons?",
+      "answer": "Main-group nonmetals (except noble gases): their nearly full valence shells and high effective nuclear charge pull electrons in, so they have high electronegativity and favorable electron affinities."
+    },
+    {
+      "id": "fc-79",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Drawing a Lewis structure",
+      "answer": "1) Count valence electrons (add one per − charge). 2) Connect atoms with single bonds, least electronegative in the center. 3) Complete octets on outer atoms. 4) If the center lacks an octet, move lone pairs into multiple bonds. CO_2: 16 e^-, O=C=O with two lone pairs on each O and none on C."
+    },
+    {
+      "id": "fc-80",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Carbonate, CO_3^{2-}",
+      "answer": "4 + 3(6) + 2 = 24 electrons. C has one double bond and two single bonds: the double-bonded O has two lone pairs, each single-bonded O has three, all in brackets with a 2− charge. It has three equivalent resonance structures."
+    },
+    {
+      "id": "fc-81",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Resonance structures",
+      "answer": "Two or more valid Lewis structures with the **same arrangement of atoms** that differ only in where the electrons (π bonds and lone pairs) are. SO_2 obeying the octet rule has 2 equivalent forms: O=S–O ↔ O–S=O."
+    },
+    {
+      "id": "fc-82",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Formal charge",
+      "answer": "Formal charge = valence electrons − nonbonding electrons − ½ (bonding electrons). In SO_4^{2-} drawn with two S=O and two S–O, S has 6 − 0 − 6 = 0; each single-bonded O is −1, making the 2− charge."
+    },
+    {
+      "id": "fc-83",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Bond polarity",
+      "answer": "The bigger the electronegativity difference (ΔEN), the more polar the bond. With H 2.1, C 2.5, N 3.0, O 3.5: O–H (1.4) > O–C (1.0) > N–H (0.9) > O–N (0.5) > C–H (0.4)."
+    },
+    {
+      "id": "fc-84",
+      "type": "flashcard",
+      "section": "lewis",
+      "prompt": "Molecular polarity",
+      "answer": "A molecule is polar (has a dipole moment) when it has polar bonds **and** a shape that doesn't cancel them. Symmetric shapes cancel: CO_2 (linear), BF_3 (trigonal planar), CH_4 and CCl_4 (tetrahedral), SF_6 (octahedral), O_2. Polar: HF, H_2O, Cl_2O (bent), NH_3."
+    },
+    {
+      "id": "fc-85",
+      "type": "flashcard",
+      "section": "shapes",
+      "prompt": "Electron-group geometries",
+      "answer": "Count electron groups on the central atom (each bond, single or multiple, counts once; each lone pair counts once). 2: linear, 180°. 3: trigonal planar, 120°. 4: tetrahedral, 109.5°. 5: trigonal bipyramidal. 6: octahedral."
+    },
+    {
+      "id": "fc-86",
+      "type": "flashcard",
+      "section": "shapes",
+      "prompt": "Shapes with lone pairs",
+      "answer": "Lone pairs set the electron geometry but aren't part of the shape. 4 groups: 1 lone pair → trigonal pyramidal (NH_3, PH_3); 2 → bent (H_2O). 3 groups, 1 lone pair → bent (SO_2). 5 groups: 3 lone pairs → linear. So X=A=X is linear with 0 or 3 lone pairs on A and bent with 1 or 2."
+    },
+    {
+      "id": "fc-87",
+      "type": "flashcard",
+      "section": "shapes",
+      "prompt": "Hybridization",
+      "answer": "Electron groups on the central atom → hybrid orbitals: 2 → *sp*, 3 → *sp*^2 (trigonal planar), 4 → *sp*^3 (NH_3, PH_3, CH_4), 5 → *sp*^3*d* (SF_4), 6 → *sp*^3*d*^2. BeCl_2 is *sp*; BCl_3 and SO_2 are *sp*^2."
+    },
+    {
+      "id": "fc-88",
+      "type": "flashcard",
+      "section": "shapes",
+      "prompt": "Counting σ and π bonds",
+      "answer": "Single bond: 1 σ. Double: 1 σ + 1 π. Triple: 1 σ + 2 π. Count every bond, including each C–H. H–C≡C–H: 3 σ, 2 π. CH_3CH_2C≡CCH_3: 12 σ, 2 π."
+    },
+    {
+      "id": "fc-89",
+      "type": "flashcard",
+      "section": "shapes",
+      "prompt": "MO diagrams for second-row diatomics",
+      "answer": "Fill σ_{2s}, σ^∗_{2s}, then (for B_2, C_2, N_2) π_{2p} **below** σ_{2p}, then π^∗_{2p}, σ^∗_{2p}. Count valence electrons to identify the molecule: Li_2 2, Be_2 4, B_2 6, C_2 8, N_2 10. Bond order = (bonding − antibonding)/2.",
+      "image": "f25-q26"
+    },
+    {
+      "id": "fc-90",
+      "type": "flashcard",
+      "section": "imf",
+      "prompt": "Strength of attractive forces",
+      "answer": "Weakest to strongest: dispersion < dipole–dipole < hydrogen bonding (H on N, O, or F) among intermolecular forces. A covalent bond is an **intra**molecular force and is far stronger than any of them; in the review, \"covalent bond\" was taken as the strongest choice."
+    },
+    {
+      "id": "fc-91",
+      "type": "flashcard",
+      "section": "imf",
+      "prompt": "Dispersion forces",
+      "answer": "Present in every molecule; they grow with molar mass and size (more electrons, more polarizable). C_8H_{18} has much stronger dispersion forces than C_2H_6, CO_2, or N_2."
+    },
+    {
+      "id": "fc-92",
+      "type": "flashcard",
+      "section": "imf",
+      "prompt": "Boiling point and intermolecular forces",
+      "answer": "Boiling separates molecules, so stronger intermolecular forces mean a higher boiling point; measuring boiling points ranks liquids by IMF strength. The lowest boiling point goes to the weakest forces: a small nonpolar molecule like SiH_4 (dispersion only) boils below polar H_2S, PH_3, HCl and hydrogen-bonded H_2O."
+    },
+    {
+      "id": "fc-93",
+      "type": "flashcard",
+      "section": "imf",
+      "prompt": "Reading a phase diagram",
+      "answer": "Lines are where two phases coexist. Triple point: all three phases. Critical point: the end of the liquid–gas line; above it liquid and gas can't be told apart. Solid is upper left (high *P*, low *T*), gas is lower right.",
+      "image": "s22-q14-labelled"
+    },
+    {
+      "id": "fc-94",
+      "type": "flashcard",
+      "section": "imf",
+      "prompt": "Sharing atoms in unit cells",
+      "answer": "Corner atom: shared by 8 cells (1/8 each). Edge: 4 cells (1/4). Face: 2 cells (1/2). Body center: 1 cell. A face-centered cubic cell has 8(1/8) + 6(1/2) = 4 atoms."
+    },
+    {
+      "id": "f25-13",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "At 0 °C, a bottle contains 325 mL of water in its liquid state. What is the volume of the water after it freezes (at 0 °C)? At 0 °C, the density of liquid water is 1.000 g/mL and the density of ice is 0.917 g/mL.",
+      "choices": [
+        "27.0 mL",
+        "298 mL",
+        "325 mL",
+        "354 mL",
+        "391 mL"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mass doesn't change on freezing: 325 mL × 1.000 g/mL = 325 g. Volume of ice = 325 g ÷ 0.917 g/mL = 354 mL. Ice is less dense, so the volume grows; 298 mL comes from multiplying by 0.917 instead of dividing."
+    },
+    {
+      "id": "f25-18",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "If the fuel efficiency of an automobile is 27.0 miles per gallon, what is its fuel efficiency in kilometers per liter? (1 km = 0.621 mile, 1.000 L = 1.057 quarts, 4 quarts = 1 gallon)",
+      "choices": [
+        "11.5 km/L",
+        "14.0 km/L",
+        "17.3 km/L",
+        "63.0 km/L",
+        "180 km/L"
+      ],
+      "answerIndex": 0,
+      "explanation": "27.0 mi/gal × (1 km / 0.621 mi) × (1 gal / 4 qt) × (1.057 qt / 1.000 L) = 11.5 km/L. Each factor is arranged so the unwanted unit cancels."
+    },
+    {
+      "id": "s25-08",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "What is the volume of 125 g of ethanol? (density of ethanol = 0.789 g/mL)",
+      "choices": [
+        "98.6 mL",
+        "125 mL",
+        "158 mL",
+        "186 mL",
+        "78.9 mL"
+      ],
+      "answerIndex": 2,
+      "explanation": "*V* = *m*/*d* = 125 g ÷ 0.789 g/mL = 158 mL. Ethanol is less dense than water, so 125 g takes up more than 125 mL; 98.6 mL comes from multiplying instead."
+    },
+    {
+      "id": "s25-32",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "How many nanograms are in 0.135 g (1 g = 10^9 ng)?",
+      "choices": [
+        "0.135 ng",
+        "1.35 × 10^8 ng",
+        "2.36 × 10^{10} ng",
+        "1.35 × 10^9 ng",
+        "135 ng"
+      ],
+      "answerIndex": 1,
+      "explanation": "0.135 g × 10^9 ng/g = 0.135 × 10^9 = 1.35 × 10^8 ng. Moving the decimal one place right lowers the exponent by one."
+    },
+    {
+      "id": "s25-44",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "How long will it take for an oxygen molecule traveling at 481 m/s to go from NY city to LA if the distance is 3944 km?",
+      "choices": [
+        "3.6 h",
+        "2.28 h",
+        "8.2 s",
+        "4.81 h",
+        "39.4 h"
+      ],
+      "answerIndex": 1,
+      "explanation": "time = distance ÷ speed. 3944 km = 3.944 × 10^6 m. 3.944 × 10^6 m ÷ 481 m/s = 8.20 × 10^3 s. ÷ 3600 s/h = 2.28 h. 8.2 s forgets to convert km to m."
+    },
+    {
+      "id": "s22-08",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "All of the following are fundamental SI units except the",
+      "choices": [
+        "Kelvin.",
+        "second.",
+        "meter.",
+        "gram."
+      ],
+      "answerIndex": 3,
+      "explanation": "The SI base unit of mass is the **kilogram**, not the gram. Kelvin, second, and meter are all base units."
+    },
+    {
+      "id": "s22-11",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "1 kilogram = ＿＿＿ milligrams",
+      "choices": [
+        "1,000",
+        "1,000,000",
+        "10,000",
+        "1 × 10^{-6}",
+        "none of the above"
+      ],
+      "answerIndex": 1,
+      "explanation": "1 kg = 1000 g and 1 g = 1000 mg, so 1 kg = 1000 × 1000 = 1,000,000 mg."
+    },
+    {
+      "id": "s22-29",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "The density (in g/cm^3) of a gold nugget that has a volume of 1.68 cm^3 and a mass of 32.4 g is ＿＿＿.",
+      "choices": [
+        "54.4",
+        "32.4",
+        "0.0184",
+        "19.3",
+        "0.0519"
+      ],
+      "answerIndex": 3,
+      "explanation": "*d* = *m*/*V* = 32.4 g ÷ 1.68 cm^3 = 19.3 g/cm^3, which is gold's real density."
+    },
+    {
+      "id": "s22-35",
+      "type": "multiple_choice",
+      "section": "measure",
+      "prompt": "The correct answer (reported to the proper number of significant figures) to the following is ＿＿＿.\n6.3 × 3.25 = ＿＿＿",
+      "choices": [
+        "20.48",
+        "21",
+        "20.475",
+        "20.5",
+        "20."
+      ],
+      "answerIndex": 4,
+      "explanation": "Multiplication keeps the fewest sig figs: 6.3 has 2. 20.475 rounds to 20 (2 sig figs), written \"20.\" so the decimal point shows the zero counts. 21 is rounded wrong."
+    },
+    {
+      "id": "f25-11",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "All of the following statements are true EXCEPT",
+      "choices": [
+        "of the 118 known elements, 91 occur naturally.",
+        "an element cannot be broken down into two or more pure substances.",
+        "a compound is a substance that contains two or more elements.",
+        "a pure compound always contains the same elements in the same mass percentages.",
+        "a solution is a heterogeneous mixture."
+      ],
+      "answerIndex": 4,
+      "explanation": "A solution is a **homogeneous** mixture: its composition is uniform throughout. The other four statements are true."
+    },
+    {
+      "id": "f25-15",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "The smallest unit into which a pure substance such as sugar or water can be divided, while still retaining its chemical properties is a(n) ＿＿＿.",
+      "choices": [
+        "ion",
+        "atom",
+        "isotope",
+        "mixture",
+        "molecule"
+      ],
+      "answerIndex": 4,
+      "explanation": "Sugar and water are covalent (molecular) substances. One molecule still is sugar or water; breaking it into atoms destroys the substance's identity."
+    },
+    {
+      "id": "f25-20",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which of the following ions has 18 electrons?",
+      "choices": [
+        "Na^+",
+        "Se^{2-}",
+        "Ca^{2+}",
+        "Mg^{2+}",
+        "Ar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ca has 20 electrons; Ca^{2+} has lost 2, leaving 18. Na^+ and Mg^{2+} have 10, and Se^{2-} has 36. Ar does have 18 electrons, but it is a neutral atom, not an ion."
+    },
+    {
+      "id": "f25-22",
+      "type": "multiple_choice",
+      "section": "matter",
+      "image": "f25-q22",
+      "prompt": "The chemical compound depicted is a(n)",
+      "choices": [
+        "ionic compound",
+        "polyatomic ion",
+        "strong base",
+        "network solid",
+        "covalent compound"
+      ],
+      "answerIndex": 4,
+      "explanation": "The model shows one discrete molecule (CH_3COOH, acetic acid) made of nonmetal atoms joined by bonds, with no charges and no repeating lattice. That's a covalent (molecular) compound."
+    },
+    {
+      "id": "f25-24",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which of the following statements about different elements is incorrect?",
+      "choices": [
+        "Potassium (K) is an alkali metal.",
+        "Fluorine (F) is a halogen.",
+        "Aluminum (Al) is a transition element.",
+        "Barium (Ba) is an alkaline earth metal.",
+        "Helium (He) is a noble gas."
+      ],
+      "answerIndex": 2,
+      "explanation": "Aluminum is in group 3A (13), a main-group metal. Transition elements are the B-group (*d*-block) metals."
+    },
+    {
+      "id": "f25-27",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which of the following observations are examples of chemical changes to aluminum?",
+      "choices": [
+        "A protective layer of oxide forms on the surface of aluminum when exposed to air.",
+        "Aluminum melts at 660 °C.",
+        "A cube of aluminum with a volume of 4.0 cm^3 has a mass of 10.8 g.",
+        "Aluminum is a good electrical conductor.",
+        "It has a density lower than other common metals, about one-third that of steel."
+      ],
+      "answerIndex": 0,
+      "explanation": "Forming aluminum oxide makes a new substance: a chemical change. Melting point, mass, volume, conductivity, and density are physical properties."
+    },
+    {
+      "id": "f25-34",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which three elements are likely to have similar chemical and physical properties?",
+      "choices": [
+        "sodium, lithium, and potassium",
+        "sodium, magnesium, and aluminum",
+        "nitrogen, oxygen, and neon",
+        "chromium, copper, and zinc",
+        "gallium, arsenic, bromine"
+      ],
+      "answerIndex": 0,
+      "explanation": "Na, Li, and K are all group 1A alkali metals with one valence electron (*ns*^1), so they behave alike. The other sets run across a period, where properties change."
+    },
+    {
+      "id": "f25-43",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Isotopes of a given element have the same number of ＿＿＿, but different numbers of ＿＿＿ in their nucleus.",
+      "choices": [
+        "neutrons, electrons",
+        "electrons, protons",
+        "protons, electrons",
+        "neutrons, protons",
+        "protons, neutrons"
+      ],
+      "answerIndex": 4,
+      "explanation": "Same element means same atomic number (protons). Isotopes differ in neutrons, which changes the mass number. Electrons aren't in the nucleus."
+    },
+    {
+      "id": "s25-03",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which element is a halogen?",
+      "choices": [
+        "Ca",
+        "Cl",
+        "Si",
+        "Na",
+        "Ar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Halogens are group 7A: F, Cl, Br, I. Ca is an alkaline earth metal, Si a metalloid, Na an alkali metal, and Ar a noble gas."
+    },
+    {
+      "id": "s25-11",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "How many electrons are found in Pb^{4+}?",
+      "choices": [
+        "88",
+        "80",
+        "82",
+        "86",
+        "78"
+      ],
+      "answerIndex": 4,
+      "explanation": "Pb has atomic number 82, so the neutral atom has 82 electrons. A 4+ charge means 4 were lost: 82 − 4 = 78."
+    },
+    {
+      "id": "s25-27",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "How many protons, neutrons and electrons are in chlorine-37 (^{37}_{17}Cl)?",
+      "choices": [
+        "37 protons, 20 neutrons, 17 electrons",
+        "17 protons, 37 neutrons, 27 electrons",
+        "17 protons, 20 neutrons, 17 electrons",
+        "17 protons, 17 neutrons, 17 electrons",
+        "37 protons, 18 neutrons, 19 electrons"
+      ],
+      "answerIndex": 2,
+      "explanation": "Protons = atomic number = 17. Neutrons = mass number − protons = 37 − 17 = 20. A neutral atom has electrons = protons = 17."
+    },
+    {
+      "id": "s25-42",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Most of the elements in the periodic table are ＿＿＿.",
+      "choices": [
+        "Polymers",
+        "Non-metals",
+        "Metalloids (semimetals)",
+        "Metals",
+        "Liquids"
+      ],
+      "answerIndex": 3,
+      "explanation": "Everything to the left of the metalloid staircase (except hydrogen) is a metal, which is most of the table. Only Hg and Br are liquids at room temperature."
+    },
+    {
+      "id": "s22-01",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "A combination of sand, salt, and water is an example of a ＿＿＿.",
+      "choices": [
+        "homogeneous mixture",
+        "heterogeneous mixture",
+        "compound",
+        "solid",
+        "pure substance"
+      ],
+      "answerIndex": 1,
+      "explanation": "The salt dissolves, but the sand doesn't: you can see separate parts, so the mixture is not uniform. That makes it heterogeneous."
+    },
+    {
+      "id": "s22-17",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which species has 48 electrons?",
+      "choices": [
+        "^{68}_{31}Ga",
+        "^{48}_{22}Ti",
+        "^{118}_{50}Sn^{2+}",
+        "^{116}_{50}Sn^{4+}",
+        "^{112}_{48}Cd^{2+}"
+      ],
+      "answerIndex": 2,
+      "explanation": "Electrons = atomic number (bottom number) − charge. Sn^{2+}: 50 − 2 = 48. Ga has 31, Ti 22, Sn^{4+} 46, Cd^{2+} 46. The top number (mass number) doesn't count electrons; Ti's 48 is a trap."
+    },
+    {
+      "id": "s22-32",
+      "type": "multiple_choice",
+      "section": "matter",
+      "prompt": "Which one of the following has the element name and symbol correctly matched?",
+      "choices": [
+        "Mg, manganese",
+        "C, copper",
+        "Sn, silicon",
+        "Ag, silver",
+        "P, potassium"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ag is silver (from Latin *argentum*). Mg is magnesium (manganese is Mn), C is carbon (copper is Cu), Sn is tin (silicon is Si), and P is phosphorus (potassium is K)."
+    },
+    {
+      "id": "f25-14",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "The formula for chromium(III) sulfate is ＿＿＿.",
+      "choices": [
+        "Cr_3(SO_4)_2",
+        "Cr_2(SO_4)_3",
+        "Cr(SO_4)_2",
+        "Cr_2SO_4",
+        "CrSO_4"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chromium(III) is Cr^{3+} and sulfate is SO_4^{2-}. Two Cr^{3+} (+6) balance three SO_4^{2-} (−6): Cr_2(SO_4)_3."
+    },
+    {
+      "id": "f25-16",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Which of the following formulas is not correct?",
+      "choices": [
+        "Al_2(SO_4)_3",
+        "NaClO_3",
+        "Ca_2O_3",
+        "Mg(NO_3)_2",
+        "KH_2PO_4"
+      ],
+      "answerIndex": 2,
+      "explanation": "Calcium is Ca^{2+} and oxide is O^{2-}, so the formula is CaO. Ca_2O_3 would need Ca^{3+}. The others balance: 2Al^{3+}/3SO_4^{2-}, Na^+/ClO_3^-, Mg^{2+}/2NO_3^-, K^+/H_2PO_4^-."
+    },
+    {
+      "id": "f25-17",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Which name–formula pair is **incorrect**?",
+      "choices": [
+        "HI, hydroiodic acid",
+        "HNO_3, nitric acid",
+        "H_2SO_4, sulfuric acid",
+        "HCl, perchloric acid",
+        "CH_3CO_2H, acetic acid"
+      ],
+      "answerIndex": 3,
+      "explanation": "HCl is hydro**chloric** acid, a binary acid. Perchloric acid is HClO_4, the oxyacid of the perchlorate ion."
+    },
+    {
+      "id": "f25-36",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "The formulas of the carbonate ion, the ammonium ion, and the chlorate ion are represented, respectively, as",
+      "choices": [
+        "CO_3^{2-}, NH_2^-, ClO_3^-",
+        "CO_3^{2-}, NH_4^+, ClO_3^-",
+        "CO_2^-, NH_4^+, ClO^-",
+        "P^{3-}, NH_3^+, ClO_2^-",
+        "CO_3^{2-}, NH_3^+, ClO_2^-"
+      ],
+      "answerIndex": 1,
+      "explanation": "Carbonate is CO_3^{2-}, ammonium is NH_4^+, and chlorate is ClO_3^- (ClO_2^- is chlorite, ClO^- is hypochlorite)."
+    },
+    {
+      "id": "f25-37",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "All of the following are named correctly EXCEPT",
+      "choices": [
+        "LiClO_4; lithium perchlorate",
+        "CaHPO_4; calcium hydrogen phosphide",
+        "NaCN; sodium cyanide",
+        "Mg(OH)_2; magnesium hydroxide",
+        "CaSO_4; calcium sulfate"
+      ],
+      "answerIndex": 1,
+      "explanation": "HPO_4^{2-} is the hydrogen phosph**ate** ion. Phosphide is P^{3-}. CaHPO_4 is calcium hydrogen phosphate."
+    },
+    {
+      "id": "f25-44",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "All of the following are named correctly EXCEPT",
+      "choices": [
+        "NiCl_2·6H_2O; nickel(II) chloride hexahydrate",
+        "MnO_2; manganese(IV) oxide",
+        "TiBr_4; titanium(IV) bromide",
+        "AuI; gold(I) iodide",
+        "FeSO_4; iron(I) sulfate"
+      ],
+      "answerIndex": 4,
+      "explanation": "Sulfate is SO_4^{2-}, so the iron in FeSO_4 is Fe^{2+}: iron(II) sulfate. The Roman numeral is the metal's charge, not the number of metal atoms."
+    },
+    {
+      "id": "s25-10",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Select the correct formula for aluminum oxide.",
+      "choices": [
+        "AlO_3",
+        "Al_3O",
+        "Al_2O_2",
+        "Al_3O_2",
+        "Al_2O_3"
+      ],
+      "answerIndex": 4,
+      "explanation": "Al^{3+} and O^{2-}: the lowest common multiple is 6, so 2 Al^{3+} (+6) and 3 O^{2-} (−6): Al_2O_3."
+    },
+    {
+      "id": "s25-19",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "What is the correct formula for a compound that is made up of aluminum and carbonate?",
+      "choices": [
+        "AlCO_3",
+        "Al(CO_3)_2",
+        "Al_2(CO_3)_3",
+        "Al_3(CO_3)_2",
+        "Al_2(CO_2)_2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Al^{3+} and CO_3^{2-}: 2 Al^{3+} (+6) balance 3 CO_3^{2-} (−6), so Al_2(CO_3)_3, with parentheses around the polyatomic ion."
+    },
+    {
+      "id": "s25-20",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Which of the following compounds is an ionic compound?",
+      "choices": [
+        "SiCl_4",
+        "BF_3",
+        "CaF_2",
+        "PCl_5",
+        "CH_3OCH_3"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ionic compounds are a metal with a nonmetal: Ca is a metal and F a nonmetal. The others are all nonmetals (B and Si are metalloids that bond covalently), so they are molecular."
+    },
+    {
+      "id": "s25-34",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Select the correct formula for manganese(IV) oxide.",
+      "choices": [
+        "MnO_2",
+        "Mn_2O",
+        "Mn_2O_2",
+        "MgO",
+        "MnO_4"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mn^{4+} and O^{2-}: one Mn^{4+} (+4) balances two O^{2-} (−4): MnO_2. (Crossing charges gives Mn_2O_4, which reduces to MnO_2.) MgO is magnesium oxide."
+    },
+    {
+      "id": "s25-36",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Select the correct name for the compound with the formula N_2O_4.",
+      "choices": [
+        "binitrogen dioxide",
+        "nitrogen(IV) oxide",
+        "dinitrogen tetroxide",
+        "nitrogen oxide",
+        "nickel oxide"
+      ],
+      "answerIndex": 2,
+      "explanation": "Two nonmetals, so use Greek prefixes: di- for 2 N, tetra- for 4 O (tetraoxide shortens to tetroxide). Roman numerals are only for metal cations."
+    },
+    {
+      "id": "s25-41",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "What is the formula for ammonium phosphate?",
+      "choices": [
+        "NH_4PO_4",
+        "NH_4(PO_4)_2",
+        "(NH_4)_2PO_4",
+        "(NH_4)_3PO_4",
+        "NH_4(PO_4)_3"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ammonium is NH_4^+ and phosphate is PO_4^{3-}. Three NH_4^+ balance one PO_4^{3-}: (NH_4)_3PO_4. NH_4^+ acts like a 1+ metal ion such as Na^+ (compare Na_3PO_4)."
+    },
+    {
+      "id": "s25-47",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "What is the charge on a Ca ion?",
+      "choices": [
+        "Ca^{2+}",
+        "Ca^{1+}",
+        "Ca^{3+}",
+        "Ca^{4+}",
+        "Ca^{2-}"
+      ],
+      "answerIndex": 0,
+      "explanation": "Calcium is in group 2A, so it loses its two valence electrons to form Ca^{2+}. Metals form positive ions."
+    },
+    {
+      "id": "s22-02",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "What is the formula of carbon tetraiodide?",
+      "choices": [
+        "CI",
+        "CI_3",
+        "CI_4",
+        "C_2I_4",
+        "C_4I"
+      ],
+      "answerIndex": 2,
+      "explanation": "No prefix on carbon means one C (mono- is dropped on the first element); tetra- means four I: CI_4."
+    },
+    {
+      "id": "s22-37",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Which formula/name pair is incorrect?",
+      "choices": [
+        "FeSO_4, iron(II) sulfate",
+        "FeS, iron(II) sulfide",
+        "Fe_2(SO_4)_3, iron(III) sulfide",
+        "Fe_2(SO_3)_3, iron(III) sulfite",
+        "FeSO_3, iron(II) sulfite"
+      ],
+      "answerIndex": 2,
+      "explanation": "SO_4^{2-} is sulf**ate**, so Fe_2(SO_4)_3 is iron(III) sulfate. Sulfide is S^{2-} only."
+    },
+    {
+      "id": "s22-44",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "Calcium chloride has the following formula.",
+      "choices": [
+        "CuCl",
+        "CuCl_2",
+        "CaCl",
+        "CaCl_2",
+        "CaClO_3"
+      ],
+      "answerIndex": 3,
+      "explanation": "Calcium is Ca (not Cu, copper). Ca^{2+} needs two Cl^-: CaCl_2. CaClO_3 would contain chlorate, not chloride."
+    },
+    {
+      "id": "s22-47",
+      "type": "multiple_choice",
+      "section": "naming",
+      "prompt": "The charge on the iron ion in the salt Fe_2O_3 is ＿＿＿.",
+      "choices": [
+        "+2",
+        "−5",
+        "+1",
+        "−6",
+        "+3"
+      ],
+      "answerIndex": 4,
+      "explanation": "Three O^{2-} give −6. Two Fe ions must supply +6, so each is Fe^{3+}: iron(III) oxide."
+    },
+    {
+      "id": "f25-05",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "What is the mass of 0.25 mol Zn?",
+      "choices": [
+        "3.8 × 10^{-3} g",
+        "0.061 g",
+        "7.3 g",
+        "16 g",
+        "2.6 × 10^2 g"
+      ],
+      "answerIndex": 3,
+      "explanation": "0.25 mol × 65.38 g/mol = 16.3 g, which is 16 g to two significant figures. 3.8 × 10^{-3} g comes from dividing by the molar mass instead of multiplying."
+    },
+    {
+      "id": "f25-12",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many moles of Fe_2O_3(s) can be produced from the reaction of 0.45 mol Fe(s) with 0.30 mol O_2(g)?\n4Fe(s) + 3O_2(g) → 2Fe_2O_3(s)",
+      "choices": [
+        "0.15 mol",
+        "0.20 mol",
+        "0.23 mol",
+        "0.45 mol",
+        "0.75 mol"
+      ],
+      "answerIndex": 1,
+      "explanation": "From Fe: 0.45 mol × (2/4) = 0.225 mol Fe_2O_3. From O_2: 0.30 mol × (2/3) = 0.20 mol. O_2 makes less, so it is the limiting reactant and the yield is 0.20 mol. 0.23 mol is what you'd get if Fe were limiting."
+    },
+    {
+      "id": "f25-31",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "When methanol undergoes complete combustion, the products are carbon dioxide and water.\n＿CH_3OH(l) + ＿O_2(g) → ＿CO_2(g) + ＿H_2O(g)\nWhat are the respective coefficients when the equation is balanced with the smallest whole numbers?",
+      "choices": [
+        "1, 1, 1, 1",
+        "1, 2, 1, 2",
+        "2, 2, 2, 4",
+        "2, 3, 2, 4",
+        "2, 4, 6, 4"
+      ],
+      "answerIndex": 3,
+      "explanation": "1 CH_3OH gives 1 CO_2 and 2 H_2O, which hold 4 O. Methanol brings 1 O, so O_2 must supply 3 O = 3/2 O_2. Doubling: 2CH_3OH + 3O_2 → 2CO_2 + 4H_2O."
+    },
+    {
+      "id": "f25-32",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Sulfur trioxide, SO_3, is made from the oxidation of SO_2, and the reaction is represented by the equation:\n2SO_2 + O_2 → 2SO_3\nA 21-g sample of SO_2 reacts with oxygen to form 18 g of SO_3. The percent yield of SO_3 is",
+      "choices": [
+        "11%",
+        "69%",
+        "17%",
+        "26%",
+        "100%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Theoretical: 21 g SO_2 ÷ 64.07 g/mol = 0.328 mol SO_2 → 0.328 mol SO_3 (2:2) × 80.07 g/mol = 26.2 g. % yield = 18 g / 26.2 g × 100 = 69%."
+    },
+    {
+      "id": "f25-33",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "What mass of carbon dioxide is produced by the complete combustion of 5.50 grams of hexane, C_6H_{14}?\n2C_6H_{14}(l) + 19O_2(g) → 12CO_2(g) + 14H_2O(g)",
+      "choices": [
+        "0.468 g",
+        "2.81 g",
+        "3.06 g",
+        "16.9 g",
+        "33.7 g"
+      ],
+      "answerIndex": 3,
+      "explanation": "5.50 g ÷ 86.18 g/mol = 0.0638 mol C_6H_{14}. × (12 CO_2 / 2 C_6H_{14}) = 0.383 mol CO_2. × 44.01 g/mol = 16.9 g."
+    },
+    {
+      "id": "f25-40",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Cyclohexene, a hydrocarbon, is 87.7% C and 12.3% H and has a molar mass of 82.1 g/mole. What is the molecular formula of this compound?",
+      "choices": [
+        "C_3H_5",
+        "C_5H_{22}",
+        "C_6H_{10}",
+        "C_6H_{14}",
+        "C_7H_{10}"
+      ],
+      "answerIndex": 2,
+      "explanation": "In 100 g: 87.7/12.01 = 7.30 mol C, 12.3/1.008 = 12.2 mol H. Ratio 1 : 1.67, ×3 = C_3H_5 (41.07 g/mol). 82.1 ÷ 41.07 = 2, so C_6H_{10}. C_3H_5 is the empirical formula, not the molecular one."
+    },
+    {
+      "id": "f25-41",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "The reaction of calcium with elemental chlorine yields calcium chloride. Write a balanced chemical equation for this reaction.",
+      "choices": [
+        "Ca(s) + Cl_2(g) → CaCl(s) + Cl(g)",
+        "Ca(s) + Cl_2(g) → CaCl_2(s)",
+        "Ca(s) + 2Cl_2(g) → CaCl_4(s)",
+        "2Ca(s) + Cl_2(g) → 2CaCl(s)",
+        "4Ca(s) + Cl_2(g) → 2Ca_2Cl(s)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chlorine is diatomic, Cl_2. Ca^{2+} needs two Cl^-, so calcium chloride is CaCl_2. Ca + Cl_2 → CaCl_2 is already balanced."
+    },
+    {
+      "id": "s25-02",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many grams of AgCl (MW = 143.32) can be formed from 3.0 moles of MgCl_2?\nMgCl_2 + 2AgNO_3 → 2AgCl + Mg(NO_3)_2",
+      "choices": [
+        "432 g",
+        "144 g",
+        "290 g",
+        "860 g",
+        "55 g"
+      ],
+      "answerIndex": 3,
+      "explanation": "3.0 mol MgCl_2 × (2 mol AgCl / 1 mol MgCl_2) × 143.32 g/mol = 860 g. 432 g skips the 2:1 mole ratio."
+    },
+    {
+      "id": "s25-06",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many moles of Na_2SO_4 can be prepared from 2 moles of NaOH and 3 moles of sulfuric acid?\n2NaOH + H_2SO_4 → Na_2SO_4 + 2H_2O",
+      "choices": [
+        "2 mol",
+        "3 mol",
+        "1 mol",
+        "1.5 mol",
+        "2.5 mol"
+      ],
+      "answerIndex": 2,
+      "explanation": "From NaOH: 2 mol × (1/2) = 1 mol Na_2SO_4. From H_2SO_4: 3 mol × (1/1) = 3 mol. NaOH makes less, so it limits: 1 mol."
+    },
+    {
+      "id": "s25-14",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "What is the percent yield of the reaction below if 32.8 g of MTBE (MW = 88.15 g/mol) is prepared from 26.3 g of isobutylene (MW 56.106 g/mol) with excess methanol?\nC_4H_8(g) + CH_3OH(l) → C_5H_{12}O(l)\n(isobutylene + methanol → MTBE)",
+      "choices": [
+        "46.87%",
+        "35.2%",
+        "79.4%",
+        "97.3%",
+        "27.3%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Theoretical yield: 26.3 g ÷ 56.106 g/mol = 0.469 mol isobutylene → 0.469 mol MTBE (1:1) × 88.15 g/mol = 41.3 g. The actual yield is given, 32.8 g. % yield = 32.8 ÷ 41.3 × 100 = 79.4%."
+    },
+    {
+      "id": "s25-17",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Calculate the molecular weight for NH_4NO_3.",
+      "choices": [
+        "123.5 g/mol",
+        "48.0 g/mol",
+        "58 g/mol",
+        "80.0 g/mol",
+        "142 g/mol"
+      ],
+      "answerIndex": 3,
+      "explanation": "NH_4NO_3 has 2 N, 4 H, 3 O: 2(14.01) + 4(1.008) + 3(16.00) = 28.02 + 4.03 + 48.00 = 80.05 g/mol. Count the N in NH_4^+ **and** in NO_3^-."
+    },
+    {
+      "id": "s25-21",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many moles of oxygen are needed to completely burn 1 mole of propane, C_3H_8?\nC_3H_8 + O_2 → CO_2 + H_2O (not balanced)",
+      "choices": [
+        "2",
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "answerIndex": 1,
+      "explanation": "Balance C: 3CO_2. Balance H: 4H_2O. Oxygen on the right: 3(2) + 4(1) = 10 O = 5 O_2. C_3H_8 + 5O_2 → 3CO_2 + 4H_2O."
+    },
+    {
+      "id": "s25-31",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many grams of titanium oxide (MW = 79.87 g/mol) can be prepared from 5.60 g of TiCl_4 (MW = 189.68 g/mol) using the reaction below?\nTiCl_4 + O_2 → TiO_2 + 2Cl_2",
+      "choices": [
+        "5.60 g",
+        "3.55 g",
+        "4.72 g",
+        "6.30 g",
+        "2.36 g"
+      ],
+      "answerIndex": 4,
+      "explanation": "5.60 g ÷ 189.68 g/mol = 0.0295 mol TiCl_4 → 0.0295 mol TiO_2 (1:1) × 79.87 g/mol = 2.36 g."
+    },
+    {
+      "id": "s25-35",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Select the correct balanced equation for the reaction below.\nNH_4NO_3 → N_2 + O_2 + H_2O",
+      "choices": [
+        "NH_4NO_3 → N_2 + 2O_2 + H_2O",
+        "NH_4NO_3 → N_2 + O_2 + H_2O",
+        "NH_4NO_3 → N_2 + O_2 + 2H_2O",
+        "2NH_4NO_3 → 2N_2 + O_2 + 4H_2O",
+        "NH_4NO_3 → N_2 + 3O_2 + 2H_2O"
+      ],
+      "answerIndex": 3,
+      "explanation": "Left: 4 N, 8 H, 6 O. Right: 2N_2 = 4 N; 4H_2O = 8 H and 4 O; O_2 = 2 O, for 6 O. Balanced. With one NH_4NO_3, C balances N and H but leaves 4 O on the right versus 3 on the left."
+    },
+    {
+      "id": "s25-43",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Select the balanced equation for the reaction below.\nNaOH + Cl_2 → NaOCl + H_2O + NaCl",
+      "choices": [
+        "NaOH + 2Cl_2 → 2NaOCl + NaCl + H_2O",
+        "2NaOH + Cl_2 → NaOCl + NaCl + H_2O",
+        "NaOH + 2Cl_2 → 2NaOCl + 2NaCl + H_2O",
+        "NaOH + Cl_2 → 2NaOCl + NaCl + H_2O",
+        "2NaOH + 2Cl_2 → NaOCl + NaCl + H_2O"
+      ],
+      "answerIndex": 1,
+      "explanation": "Products hold 2 Na (NaOCl + NaCl), 2 Cl, 2 O, and 2 H. 2NaOH supplies 2 Na, 2 O, 2 H, and one Cl_2 supplies 2 Cl. Balanced."
+    },
+    {
+      "id": "s25-46",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "What is the empirical formula for a compound that has a percent composition of 40.92% C, 4.58% H, 54.50% O by mass?",
+      "choices": [
+        "C_2H_3O_2",
+        "C_3H_4O_3",
+        "C_4H_3O_2",
+        "C_6H_3O_6",
+        "C_2H_2O_2"
+      ],
+      "answerIndex": 1,
+      "explanation": "In 100 g: C 40.92/12.01 = 3.407 mol; H 4.58/1.008 = 4.54 mol; O 54.50/16.00 = 3.406 mol. Divide by 3.406: 1 : 1.33 : 1. Multiply by 3: C_3H_4O_3."
+    },
+    {
+      "id": "s25-49",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "How many copper atoms are in a sample containing 3.2 g of copper metal?",
+      "choices": [
+        "3.03 × 10^{22} atoms",
+        "3.2 atoms",
+        "203 atoms",
+        "1.93 × 10^{24} atoms",
+        "1.88 × 10^{12} atoms"
+      ],
+      "answerIndex": 0,
+      "explanation": "3.2 g ÷ 63.55 g/mol = 0.0504 mol Cu. × 6.022 × 10^{23} atoms/mol = 3.03 × 10^{22} atoms. 1.93 × 10^{24} multiplies by the molar mass instead of dividing."
+    },
+    {
+      "id": "s22-19",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "The combustion of ammonia in the presence of excess oxygen yields NO_2 (molar mass = 46.01 g/mol) and H_2O (molar mass 18.02 g/mol):\n4NH_3(g) + 7O_2(g) → 4NO_2(g) + 6H_2O(g)\nThe combustion of 43.9 g of ammonia (molar mass = 17.04 g/mol) produces ＿＿＿ g of H_2O.",
+      "choices": [
+        "46.4",
+        "43.9",
+        "2.58",
+        "0.954",
+        "69.3"
+      ],
+      "answerIndex": 4,
+      "explanation": "43.9 g ÷ 17.04 g/mol = 2.576 mol NH_3. × (6 H_2O / 4 NH_3) = 3.864 mol H_2O. × 18.02 g/mol ≈ 69.6 g, and the closest choice is 69.3 g. 46.4 g uses a 1:1 ratio."
+    },
+    {
+      "id": "s22-27",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "Sulfur and fluorine react in a combination reaction to produce sulfur hexafluoride:\nS(s) + 3F_2(g) → SF_6(g)\nIn a particular experiment, the percent yield is 79.0%. This means that in this experiment, a 7.90-g sample of fluorine (molar mass = 38.00 g/mol) yields ＿＿＿ g of SF_6 (molar mass = 146.06 g/mol).",
+      "choices": [
+        "7.99",
+        "24.0",
+        "0.110",
+        "10.1",
+        "30.3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Theoretical: 7.90 g F_2 ÷ 38.00 g/mol = 0.208 mol F_2. × (1 SF_6 / 3 F_2) = 0.0693 mol SF_6. × 146.06 g/mol = 10.1 g. Actual = 10.1 g × 0.790 = 7.99 g. 10.1 g is the theoretical yield, a trap."
+    },
+    {
+      "id": "s22-43",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "What is the empirical formula of a substance that contains 2.64 g of C, 0.444 g of H, and 7.04 g of O?",
+      "choices": [
+        "CH_2O_2",
+        "C_3H_4O_4",
+        "C_2H_4O_3",
+        "C_2H_4O_2"
+      ],
+      "answerIndex": 0,
+      "explanation": "C: 2.64/12.01 = 0.220 mol. H: 0.444/1.008 = 0.440 mol. O: 7.04/16.00 = 0.440 mol. Divide by 0.220: 1 : 2 : 2, so CH_2O_2."
+    },
+    {
+      "id": "s22-45",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "The formula weight of potassium dichromate (K_2Cr_2O_7) is ＿＿＿ amu.",
+      "choices": [
+        "333.08",
+        "107.09",
+        "242.18",
+        "294.18",
+        "255.08"
+      ],
+      "answerIndex": 3,
+      "explanation": "2 K (2 × 39.10 = 78.20) + 2 Cr (2 × 52.00 = 104.00) + 7 O (7 × 16.00 = 112.00) = 294.2 amu."
+    },
+    {
+      "id": "s22-46",
+      "type": "multiple_choice",
+      "section": "stoich",
+      "prompt": "When the following equation is balanced, the coefficient of Al is ＿＿＿.\nAl(s) + H_2O(l) → Al(OH)_3(s) + H_2(g)",
+      "choices": [
+        "3",
+        "5",
+        "1",
+        "4",
+        "2"
+      ],
+      "answerIndex": 4,
+      "explanation": "Each Al(OH)_3 needs 3 H_2O. 1 Al + 3 H_2O → Al(OH)_3 + 3/2 H_2. Doubling to clear the fraction: 2Al + 6H_2O → 2Al(OH)_3 + 3H_2. The coefficient of Al is 2."
+    },
+    {
+      "id": "f25-01",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "The balanced equation for the reaction of aqueous solutions of potassium sulfide and hydrochloric acid is",
+      "choices": [
+        "K_2S(aq) + 2HCl(aq) → 2KH(aq) + SCl_2(g)",
+        "K_2S(aq) + HCl(aq) → HS(g) + KCl(aq)",
+        "K_2S(aq) + 2HCl(aq) → H_2S(g) + 2KCl(aq)",
+        "K_2S(aq) + 2HCl(aq) → 2K(s) + H_2(g) + SCl_2(g)",
+        "K_2S(aq) + 2HCl(aq) → S(s) + H_2(g) + 2KCl(aq)"
+      ],
+      "answerIndex": 2,
+      "explanation": "A sulfide plus an acid is a gas-forming exchange reaction: the H^+ joins S^{2-} to make H_2S gas, and K^+ pairs with Cl^- as KCl. Two HCl supply the two H in H_2S, giving 2KCl."
+    },
+    {
+      "id": "f25-02",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Which of the following is a redox reaction?",
+      "choices": [
+        "SO_3(g) + H_2O → H_2SO_4(l)",
+        "H^+(aq) + NaHCO_3(s) → H_2O + CO_2(g) + Na^+(aq)",
+        "5Fe^{2+}(aq) + MnO_4^-(aq) + 8H^+(aq) → 5Fe^{3+}(aq) + Mn^{2+}(aq) + 4H_2O",
+        "Mg(NO_3)_2(aq) + 2KI(aq) → MgI_2(s) + 2KNO_3(s)",
+        "2NaOH(aq) + Cu(NO_3)_2(aq) → Cu(OH)_2(s) + 2NaNO_3(aq)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fe goes from +2 to +3 (oxidized) and Mn goes from +7 in MnO_4^- to +2 (reduced). In the other four no oxidation number changes: they are a combination of oxides, a gas-forming acid reaction, and two exchange reactions."
+    },
+    {
+      "id": "f25-04",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Identify the net ionic equation of a precipitation reaction.",
+      "choices": [
+        "Zn(s) + FeCl_2(aq) → ZnCl_2(aq) + Fe(s)",
+        "Cu(OH)_2(s) + 2H^+(aq) → Cu^{2+}(aq) + 2H_2O(l)",
+        "3Fe^{2+}(aq) + 2PO_4^{3-}(aq) → Fe_3(PO_4)_2(s)",
+        "Cu(s) + 2AgNO_3(aq) → Cu(NO_3)_2(aq) + 2Ag(s)",
+        "2Mg(s) + O_2(g) → 2MgO(s)"
+      ],
+      "answerIndex": 2,
+      "explanation": "A precipitation net ionic equation starts with aqueous ions and ends with an insoluble solid. A and D are single-displacement redox reactions, B dissolves a solid with acid, and E is a combination (redox) reaction."
+    },
+    {
+      "id": "f25-25",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "When a solution of lithium chloride and a solution of ammonium sulfate are mixed,",
+      "choices": [
+        "a new salt is formed.",
+        "no reaction occurs.",
+        "a precipitate forms.",
+        "an acid and a base are formed.",
+        "a gas is evolved."
+      ],
+      "answerIndex": 1,
+      "explanation": "Swapping partners would give Li_2SO_4 and NH_4Cl. Both are soluble (Li^+ and NH_4^+ salts always are), and no gas or water forms, so the ions just stay in solution: no reaction."
+    },
+    {
+      "id": "f25-28",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "The equation 2C_2H_6 + 7O_2 → 4CO_2 + 6H_2O is an oxidation-reduction reaction. True or false, and why?",
+      "choices": [
+        "True; the carbon is oxidized, and the oxygen is reduced.",
+        "True; the carbon is reduced, and the oxygen is oxidized.",
+        "True; the carbon is oxidized, and the hydrogen is reduced.",
+        "True; the oxygen is reduced, and the hydrogen is oxidized.",
+        "False"
+      ],
+      "answerIndex": 0,
+      "explanation": "Combustion is redox. C goes from −3 in C_2H_6 to +4 in CO_2 (oxidized); O goes from 0 in O_2 to −2 (reduced). H stays +1 throughout."
+    },
+    {
+      "id": "f25-35",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "In the following reaction, which species is oxidized?\n3Na_2S(s) + 8H^+(aq) + 2NO_3^-(aq) → 6Na^+(aq) + 3S(s) + 2NO(g) + 4H_2O(l)",
+      "choices": [
+        "NO_3^-",
+        "Na_2S",
+        "Na^+",
+        "NO",
+        "H^+"
+      ],
+      "answerIndex": 1,
+      "explanation": "S goes from −2 in Na_2S to 0 in S(s): it loses electrons, so Na_2S is oxidized. N goes from +5 in NO_3^- to +2 in NO, so NO_3^- is reduced. Na stays +1 and H stays +1."
+    },
+    {
+      "id": "f25-42",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "The balanced chemical equation for the reaction of an aqueous solution of copper(II) nitrate with sodium hydroxide is",
+      "choices": [
+        "Cu(s) + 2NaOH(aq) → Cu(OH)_2(s) + 2Na(s)",
+        "Cu(NO_3)_2(aq) + 2OH^-(aq) → Cu^{2+}(aq) + 2H_2O(l)",
+        "Cu(NO_3)_2(aq) + 2NaOH(aq) → Cu(OH)_2(s) + 2NaNO_3(aq)",
+        "Cu(NO_3)_2(aq) + 2Ag(s) → Cu(s) + 2AgNO_3(aq)",
+        "Cu(NO_2)_2(aq) + H_2O(l) → 2HNO_2(aq) + Cu(OH)_2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Copper(II) nitrate is Cu(NO_3)_2. Swapping partners with NaOH gives insoluble Cu(OH)_2(s) and soluble NaNO_3. Two NaOH balance the two NO_3^-."
+    },
+    {
+      "id": "f25-46",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "What volume of 0.745 *M* Na_2CO_3 (106 g/mol) solution contains 50.3 g of Na_2CO_3?",
+      "choices": [
+        "0.354 L",
+        "7.16 × 10^3 L",
+        "0.637 L",
+        "3.97 × 10^3 L",
+        "1.57 L"
+      ],
+      "answerIndex": 2,
+      "explanation": "50.3 g ÷ 106 g/mol = 0.4745 mol. *V* = mol ÷ *M* = 0.4745 mol ÷ 0.745 mol/L = 0.637 L."
+    },
+    {
+      "id": "s25-01",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Select the reaction that is a precipitation reaction.",
+      "choices": [
+        "AgNO_3(aq) + HCl(aq) → AgCl(s) + HNO_3(aq)",
+        "CH_4(g) + 2O_2(g) → CO_2(g) + 2H_2O(g)",
+        "Mg(s) + 2HCl(aq) → MgCl_2(aq) + H_2(g)",
+        "NaOH(aq) + CH_3CO_2H(aq) → CH_3CO_2Na(aq) + H_2O(aq)",
+        "Zn(s) + CuCl_2(aq) → Cu(s) + ZnCl_2(aq)"
+      ],
+      "answerIndex": 0,
+      "explanation": "A precipitation reaction turns two aqueous solutions into a solid: AgCl(s) forms because silver chloride is insoluble. B is combustion, C and E are single-displacement (redox), and D is acid–base."
+    },
+    {
+      "id": "s25-23",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "What is the salt formed from the reaction below?\n2HNO_3(aq) + Ca(OH)_2(aq) → 2H_2O + ?",
+      "choices": [
+        "CaNO_3",
+        "Ca(NO_3)_2",
+        "Ca_2NO_3",
+        "CaN_3",
+        "Ca(NO_3)_3"
+      ],
+      "answerIndex": 1,
+      "explanation": "The salt is the base's cation with the acid's anion: Ca^{2+} and NO_3^-. Two nitrates balance one Ca^{2+}: Ca(NO_3)_2, which also uses both HNO_3."
+    },
+    {
+      "id": "s25-25",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Which reaction below is an acid base reaction?",
+      "choices": [
+        "HNO_3(aq) + KOH(aq) → KNO_3(aq) + H_2O(l)",
+        "AgNO_3(aq) + NaCl(aq) → AgCl(s) + NaNO_3(aq)",
+        "CH_3CH_3(g) + O_2(g) → CO_2(g) + H_2O(g)",
+        "Cu(s) + AgNO_3(aq) → Cu(NO_3)_2 + Ag(s)",
+        "Mg(s) + HCl(aq) → MgCl_2 + H_2(g)"
+      ],
+      "answerIndex": 0,
+      "explanation": "An acid (HNO_3) plus a base (KOH) gives a salt (KNO_3) and water. B is precipitation, C is combustion, and D and E are single-displacement redox reactions."
+    },
+    {
+      "id": "s25-30",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "How much 3.00 M NaOH is needed to prepare 500. mL of 0.1 M NaOH?",
+      "choices": [
+        "20.0 mL",
+        "12.0 mL",
+        "3.0 mL",
+        "6.6 mL",
+        "16.7 mL"
+      ],
+      "answerIndex": 4,
+      "explanation": "Dilution: *M*_1*V*_1 = *M*_2*V*_2. (3.00 M)*V*_1 = (0.1 M)(500. mL), so *V*_1 = 50 ÷ 3.00 = 16.7 mL."
+    },
+    {
+      "id": "s25-38",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Select the reaction that is a redox (oxidation-reduction) reaction.",
+      "choices": [
+        "HCl(aq) + NaOH(aq) → NaCl(aq) + H_2O(l)",
+        "2NaI(aq) + Pb(NO_3)_2 → PbI_2(s) + 2NaNO_3(aq)",
+        "CH_3CH_2OH(aq) + HCl(aq) → CH_3CH_2Cl(aq) + H_2O(aq)",
+        "NH_3(aq) + HCl(aq) → NH_4Cl(aq)",
+        "Zn(s) + CuCl_2(aq) → ZnCl_2(aq) + Cu(s)"
+      ],
+      "answerIndex": 4,
+      "explanation": "Zn goes from 0 to +2 (oxidized) and Cu from +2 to 0 (reduced). A free element on one side is the giveaway. A and D are acid–base, B is precipitation, and C is a substitution with no change in oxidation numbers."
+    },
+    {
+      "id": "s25-48",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "What type of reaction is the reaction below?\nCH_4(g) + 2O_2(g) → CO_2(g) + 2H_2O(g)",
+      "choices": [
+        "acid base reaction",
+        "precipitation reaction",
+        "combustion reaction",
+        "nuclear reaction",
+        "single displacement reaction"
+      ],
+      "answerIndex": 2,
+      "explanation": "A hydrocarbon burning in O_2 to give CO_2 and H_2O is combustion."
+    },
+    {
+      "id": "s22-05",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "What is the oxidation number of the sulfur atom in H_2SO_4?",
+      "choices": [
+        "+4",
+        "+2",
+        "−2",
+        "+6",
+        "0"
+      ],
+      "answerIndex": 3,
+      "explanation": "The oxidation numbers add to zero: 2(+1) + S + 4(−2) = 0, so S = +6."
+    },
+    {
+      "id": "s22-18",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "Using the chemical equation given below, determine the number of milliliters of 0.00300 M phosphoric acid required to neutralize 25.00 mL of 0.00150 M calcium hydroxide.\n3Ca(OH)_2(aq) + 2H_3PO_4(aq) → Ca_3(PO_4)_2(aq) + 6H_2O(l)",
+      "choices": [
+        "12.5 mL",
+        "8.33 mL",
+        "1.69 mL",
+        "18.8 mL",
+        "16.0 mL"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ca(OH)_2: 0.02500 L × 0.00150 M = 3.75 × 10^{-5} mol. × (2 H_3PO_4 / 3 Ca(OH)_2) = 2.50 × 10^{-5} mol H_3PO_4. ÷ 0.00300 M = 8.33 × 10^{-3} L = 8.33 mL. 18.8 mL uses the ratio upside down."
+    },
+    {
+      "id": "s22-25",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "The molarity (M) of an aqueous solution containing 22.5 g of sucrose (C_{12}H_{22}O_{11}) in 35.5 mL of solution is ＿＿＿.",
+      "choices": [
+        "1.85",
+        "3.52",
+        "0.0657",
+        "0.104",
+        "1.85 × 10^{-3}"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sucrose is 342.3 g/mol: 22.5 g ÷ 342.3 = 0.0657 mol. *M* = 0.0657 mol ÷ 0.0355 L = 1.85 M. Leaving the volume in mL gives 1.85 × 10^{-3}."
+    },
+    {
+      "id": "s22-30",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "What are the spectator ions in the reaction between KOH(aq) and HNO_3(aq)?",
+      "choices": [
+        "K^+ and NO_3^-",
+        "OH^- only",
+        "H^+ and OH^-",
+        "H^+ and NO_3^-",
+        "K^+ and H^+"
+      ],
+      "answerIndex": 0,
+      "explanation": "KOH + HNO_3 → KNO_3 + H_2O. Written as ions, K^+ and NO_3^- appear unchanged on both sides, so they are spectators. H^+ and OH^- react to make water (the net ionic equation)."
+    },
+    {
+      "id": "s22-33",
+      "type": "multiple_choice",
+      "section": "reactions",
+      "prompt": "The reaction 2HNO_3(aq) + Ba(OH)_2(aq) → Ba(NO_3)_2(aq) + 2H_2O(l) is best classified as a(n)",
+      "choices": [
+        "None of the above",
+        "single replacement reaction.",
+        "acid-base neutralization reaction.",
+        "precipitation reaction.",
+        "oxidation-reduction reaction."
+      ],
+      "answerIndex": 2,
+      "explanation": "An acid (HNO_3) and a base (Ba(OH)_2) form a salt and water. Ba(NO_3)_2 is soluble, so nothing precipitates, and no oxidation numbers change."
+    },
+    {
+      "id": "f25-08",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "Which of the following statements is true about the kinetic molecular theory?",
+      "choices": [
+        "The volume of a gas particle is considered to be small: about 0.10 mL.",
+        "Pressure is due to the collisions of the gas particles with the walls of the container.",
+        "Gas particles repel each other but do not attract one another.",
+        "Adding an ideal gas to a closed container will cause an increase in temperature.",
+        "The root mean square speed of gas particles increases with increasing pressure."
+      ],
+      "answerIndex": 1,
+      "explanation": "Gas pressure is the force of particles colliding with the walls. KMT treats particle volume as negligible (not 0.10 mL), assumes no attractions **or** repulsions, and makes average speed depend only on temperature, not on pressure or the amount of gas."
+    },
+    {
+      "id": "f25-10",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "A sample of oxygen gas (O_2) has a volume of 7.08 L at a temperature of 19 °C and a pressure of 1.38 atm. Calculate the moles of O_2 molecules present in this gas sample.",
+      "choices": [
+        "6.27 mol",
+        "0.408 mol",
+        "0.816 mol",
+        "0.204 mol",
+        "none of these"
+      ],
+      "answerIndex": 1,
+      "explanation": "*T* = 19 + 273.15 = 292.15 K. *n* = *PV*/*RT* = (1.38 atm)(7.08 L) / [(0.08206 L·atm/(mol·K))(292.15 K)] = 9.77/23.97 = 0.408 mol. 0.816 would be moles of O atoms, and 6.27 comes from leaving *T* in °C."
+    },
+    {
+      "id": "f25-47",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "A 4.11 L sample of H_2 at STP would contain how many grams of hydrogen?",
+      "choices": [
+        "1.83 × 10^3 g",
+        "13.7 g",
+        "183 g",
+        "1,100 g",
+        "0.367 g"
+      ],
+      "answerIndex": 4,
+      "explanation": "At STP one mole fills 22.4 L: 4.11 L ÷ 22.4 L/mol = 0.183 mol H_2. × 2.0 g/mol ≈ 0.37 g. (With 2.016 g/mol you get 0.370 g; the key's 0.367 g uses 2.00 g/mol.) The other choices multiply by 22.4 instead of dividing."
+    },
+    {
+      "id": "f25-48",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "You have collected a sample of oxygen gas in a gas collection tube. To determine how much gas is in the tube it is necessary to measure the sample's",
+      "choices": [
+        "concentration",
+        "specific heat capacity",
+        "volume",
+        "temperature, volume, and pressure",
+        "density"
+      ],
+      "answerIndex": 3,
+      "explanation": "The amount of gas is *n* = *PV*/*RT*, so you need pressure, volume, and temperature. Volume alone isn't enough because the same number of moles takes up different volumes at different *T* and *P*."
+    },
+    {
+      "id": "s25-29",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "If a 3.00 L sample of gas at 37 °C is cooled to 0 °C, what would the new volume be?",
+      "choices": [
+        "6.00 L",
+        "0.80 L",
+        "1.25 L",
+        "3.00 L",
+        "2.64 L"
+      ],
+      "answerIndex": 4,
+      "explanation": "Charles's law with kelvin temperatures: *T*_1 = 310 K, *T*_2 = 273 K. *V*_2 = *V*_1 × *T*_2/*T*_1 = 3.00 L × 273/310 = 2.64 L. Cooling shrinks the gas. Using °C would divide by zero."
+    },
+    {
+      "id": "s25-33",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "What is the *v*_{rms} (root mean squared velocity) of an N_2 molecule at 25 °C?",
+      "choices": [
+        "728 m/s",
+        "23 m/s",
+        "515 m/s",
+        "16.3 m/s",
+        "32.6 m/s"
+      ],
+      "answerIndex": 2,
+      "explanation": "*u*_{rms} = √(3*RT*/*M*) with *R* = 8.314 J/(mol·K), *T* = 298 K, and *M* in kg/mol: 0.02802 kg/mol. √(3 × 8.314 × 298 / 0.02802) = √(2.65 × 10^5) = 515 m/s. Using 28.02 g/mol instead of kg/mol gives 16.3 m/s."
+    },
+    {
+      "id": "s25-39",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "What volume would 5.00 g of N_2(g) occupy at 25 °C and 1.0 atm?",
+      "choices": [
+        "4.37 L",
+        "22.5 L",
+        "11.5 L",
+        "1 L",
+        "13 L"
+      ],
+      "answerIndex": 0,
+      "explanation": "*n* = 5.00 g ÷ 28.02 g/mol = 0.178 mol. *V* = *nRT*/*P* = (0.178)(0.08206)(298 K) / 1.0 atm = 4.37 L. 22.4 L/mol is only for STP (0 °C)."
+    },
+    {
+      "id": "s22-06",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "At a temperature of ＿＿＿ °C, 0.444 mol of CO gas occupies 11.8 L at 1.17 atm. (*R* = 0.08206 L·atm/mol·K)",
+      "choices": [
+        "73",
+        "106",
+        "379",
+        "32",
+        "14"
+      ],
+      "answerIndex": 1,
+      "explanation": "*T* = *PV*/*nR* = (1.17)(11.8) / [(0.444)(0.08206)] = 13.81 / 0.03643 = 379 K. The question asks for °C: 379 − 273 = 106 °C. 379 is the kelvin trap."
+    },
+    {
+      "id": "s22-13",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "What volume (L) of NH_3 gas at STP is produced by the complete reaction of 7.5 g of H_2O according to the following reaction?\nMg_3N_2(s) + 6H_2O(l) → 3Mg(OH)_2(aq) + 2NH_3(g)",
+      "choices": [
+        "28",
+        "9.3",
+        "19",
+        "0.32",
+        "3.1"
+      ],
+      "answerIndex": 4,
+      "explanation": "7.5 g H_2O ÷ 18.02 g/mol = 0.416 mol. × (2 NH_3 / 6 H_2O) = 0.139 mol NH_3. At STP: × 22.4 L/mol = 3.1 L."
+    },
+    {
+      "id": "s22-22",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "A flask contains a mixture of He and Ne at a total pressure of 2.6 atm. There are 2.0 mol of He and 5.0 mol of Ne in the flask. The partial pressure of He is ＿＿＿ atm.",
+      "choices": [
+        "0.74",
+        "1.04",
+        "1.86",
+        "9.1",
+        "6.5"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mole fraction of He = 2.0 / (2.0 + 5.0) = 0.286. *P*_{He} = 0.286 × 2.6 atm = 0.74 atm. 1.86 atm is the Ne partial pressure."
+    },
+    {
+      "id": "s22-42",
+      "type": "multiple_choice",
+      "section": "gases",
+      "prompt": "A balloon originally had a volume of 4.39 L at 44 °C and a pressure of 729 torr. The balloon must be cooled to ＿＿＿ °C to reduce its volume to 3.78 L (at constant pressure).",
+      "choices": [
+        "38",
+        "273",
+        "0",
+        "72.9",
+        "546"
+      ],
+      "answerIndex": 2,
+      "explanation": "*T*_1 = 44 + 273 = 317 K. *T*_2 = *T*_1 × *V*_2/*V*_1 = 317 K × 3.78/4.39 = 273 K = 0 °C. 273 is the kelvin value; the question asks for °C. The pressure doesn't matter because it's constant."
+    },
+    {
+      "id": "f25-07",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "At constant pressure, the sign of *q* for the process CO_2(s) → CO_2(g) is expected to be",
+      "choices": [
+        "positive, and the process is exothermic.",
+        "negative, and the process is exothermic.",
+        "impossible to predict.",
+        "positive, and the process is endothermic.",
+        "negative, and the process is endothermic."
+      ],
+      "answerIndex": 3,
+      "explanation": "Solid to gas is sublimation. Pulling the molecules apart takes energy, so the system absorbs heat: *q* > 0, endothermic. A positive *q* always goes with endothermic, so A and E can never be right."
+    },
+    {
+      "id": "f25-21",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "An appropriate instrument for determining the heat absorbed by the dissolution of ammonium nitrate in water is a(n)",
+      "choices": [
+        "optical spectrometer",
+        "50 mL buret",
+        "calorimeter",
+        "pH meter",
+        "digital multimeter"
+      ],
+      "answerIndex": 2,
+      "explanation": "A calorimeter measures the heat flow of a process from the temperature change of its contents."
+    },
+    {
+      "id": "f25-29",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "How much heat is evolved upon the complete oxidation of 9.12 g of aluminum at 25 °C and 1 atm pressure?\n2Al(s) + 1½O_2(g) → Al_2O_3(s)    Δ*H*° = −1676 kJ",
+      "choices": [
+        "1.53 × 10^4 kJ",
+        "566 kJ",
+        "1130 kJ",
+        "283 kJ",
+        "142 kJ"
+      ],
+      "answerIndex": 3,
+      "explanation": "9.12 g Al ÷ 26.98 g/mol = 0.338 mol Al. × (1676 kJ / 2 mol Al) = 283 kJ released. **Heads-up:** the Fall 2025 exam printed this equation with −838 kJ, which is the value **per mole of Al**, not per 2 mol. Taking −838 kJ for 2 mol Al gives 142 kJ, which is also a choice. The real Δ*H*°_f of Al_2O_3 is −1676 kJ/mol, and the answer choices are built around it, so 283 kJ is the intended answer."
+    },
+    {
+      "id": "f25-30",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "A 4.60-g sample of iron is heated from 47.0 °C to 75.0 °C. The amount of energy required is 57.96 J. The specific heat of this sample of iron is",
+      "choices": [
+        "0.450 J/g·°C",
+        "1.233 J/g·°C",
+        "2.07 J/g·°C",
+        "0.162 J/g·°C",
+        "0.746 J/g·°C"
+      ],
+      "answerIndex": 0,
+      "explanation": "Δ*T* = 75.0 − 47.0 = 28.0 °C. *c* = *q*/(*m*Δ*T*) = 57.96 J / (4.60 g × 28.0 °C) = 0.450 J/(g·°C)."
+    },
+    {
+      "id": "s25-04",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "Calculate the Δ*E* for a system that has *q* = +56 kJ and *w* = −22 kJ.",
+      "choices": [
+        "−78 kJ",
+        "34 kJ",
+        "+78 kJ",
+        "−34 kJ",
+        "14 kJ"
+      ],
+      "answerIndex": 1,
+      "explanation": "Δ*E* = *q* + *w* = (+56 kJ) + (−22 kJ) = +34 kJ. The system took in 56 kJ of heat and did 22 kJ of work."
+    },
+    {
+      "id": "s25-07",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "25 mL of 1.0 M H_2SO_4 is added to 25 mL of 2 M NaOH. The temperature of the mixture rises from 25 °C to 27 °C. The neutralization reaction is ＿＿＿.",
+      "choices": [
+        "flammable",
+        "mesothermic",
+        "endothermic",
+        "exothermic",
+        "Not enough information to determine"
+      ],
+      "answerIndex": 3,
+      "explanation": "The solution got warmer, so the reaction released heat into it: exothermic (Δ*H* negative). An endothermic reaction would cool the mixture."
+    },
+    {
+      "id": "s25-24",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "Calculate the enthalpy of decomposition of CaCO_3 into CaO and CO_2.\nCaCO_3(s) → CaO(s) + CO_2(g)\nΔ*H*°_f (kJ/mol): CaCO_3(s) −1270.6, CaO(s) −634.9, CO_2(g) −393.5",
+      "choices": [
+        "−242.2 kJ/mol",
+        "−2299 kJ/mol",
+        "−1270 kJ/mol",
+        "242.2 kJ/mol",
+        "−393.5 kJ/mol"
+      ],
+      "answerIndex": 3,
+      "explanation": "Δ*H*° = ΣΔ*H*°_f(products) − ΣΔ*H*°_f(reactants) = [(−634.9) + (−393.5)] − (−1270.6) = −1028.4 + 1270.6 = +242.2 kJ. Positive: decomposing limestone takes heat. Watch the sign when you subtract a negative."
+    },
+    {
+      "id": "s25-28",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "A calorimetry experiment determined that 878 J of energy was transferred from an unknown metal to the calorimeter. If the temperature of a 50 g sample of the metal decreased from 67.2 °C to 21.6 °C, what is the likely identity of the metal?",
+      "choices": [
+        "gold, *c* = 0.128 J/g·K",
+        "copper, *c* = 0.385 J/g·K",
+        "aluminum, *c* = 0.902 J/g·K",
+        "stainless steel, *c* = 0.460 J/g·K",
+        "silver, *c* = 0.235 J/g·K"
+      ],
+      "answerIndex": 1,
+      "explanation": "Δ*T* = 67.2 − 21.6 = 45.6 °C (a change in °C equals a change in K). *c* = *q*/(*m*Δ*T*) = 878 J / (50 g × 45.6 K) = 0.385 J/(g·K): copper."
+    },
+    {
+      "id": "s25-37",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "How much heat is required to raise 40 g of water from 20 °C to 100 °C at 1 atm? Assume no loss of heat in this process. The heat capacity for water is 4.184 J/g·°C.",
+      "choices": [
+        "44 kJ",
+        "20.1 kJ",
+        "40 kJ",
+        "13.4 kJ",
+        "2 kJ"
+      ],
+      "answerIndex": 3,
+      "explanation": "*q* = *mc*Δ*T* = 40 g × 4.184 J/(g·°C) × 80 °C = 13,389 J = 13.4 kJ. The water only reaches 100 °C; it doesn't boil, so no heat of vaporization is added."
+    },
+    {
+      "id": "s22-21",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "When 0.750 mol of CH_4(g) reacts with excess Cl_2(g) at constant pressure according to the chemical equation shown below, 531 kJ of heat are released. Calculate the value of Δ*H* for this reaction, as written.\n2CH_4(g) + 3Cl_2(g) → 2CHCl_3(l) + 3H_2(g)    Δ*H* = ?",
+      "choices": [
+        "−1420 kJ",
+        "+708 kJ",
+        "+1420 kJ",
+        "−708 kJ"
+      ],
+      "answerIndex": 0,
+      "explanation": "531 kJ ÷ 0.750 mol = 708 kJ per mole of CH_4. The equation as written uses 2 mol CH_4: 2 × 708 = 1416 ≈ 1420 kJ. Heat is released, so Δ*H* = −1420 kJ. −708 kJ is per mole, not per equation."
+    },
+    {
+      "id": "s22-36",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "image": "s22-q36",
+      "prompt": "Given the data in the table, Δ*H*°_{rxn} for the reaction\n4NH_3(g) + 5O_2(g) → 4NO(g) + 6H_2O(l)\nis ＿＿＿ kJ.",
+      "choices": [
+        "−1172",
+        "−150",
+        "−1892",
+        "−1540",
+        "The Δ*H*°_f of O_2(g) is needed for the calculation."
+      ],
+      "answerIndex": 0,
+      "explanation": "Products: 4(90) + 6(−286) = 360 − 1716 = −1356 kJ. Reactants: 4(−46) + 5(0) = −184 kJ. Δ*H*° = −1356 − (−184) = −1172 kJ. O_2(g) is an element in its standard state, so its Δ*H*°_f is 0; no extra data needed."
+    },
+    {
+      "id": "s22-40",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "A ＿＿＿ Δ*H* corresponds to an ＿＿＿ process.",
+      "choices": [
+        "negative, endothermic",
+        "negative, exothermic",
+        "positive, exothermic",
+        "zero, exothermic",
+        "zero, endothermic"
+      ],
+      "answerIndex": 1,
+      "explanation": "Negative Δ*H* means the system lost heat to its surroundings: exothermic. Positive Δ*H* means endothermic."
+    },
+    {
+      "id": "s22-41",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "Calculate the value of Δ*E* in joules for a system that loses 50 J of heat and has 150 J of work performed on it by the surroundings.",
+      "choices": [
+        "−100",
+        "100",
+        "−200",
+        "50",
+        "+200"
+      ],
+      "answerIndex": 1,
+      "explanation": "Heat lost: *q* = −50 J. Work done **on** the system: *w* = +150 J. Δ*E* = *q* + *w* = −50 + 150 = +100 J."
+    },
+    {
+      "id": "s22-50",
+      "type": "multiple_choice",
+      "section": "thermo",
+      "prompt": "Given the following reactions\nFe_2O_3(s) + 3CO(s) → 2Fe(s) + 3CO_2(g)    Δ*H* = −28.0 kJ\n3Fe(s) + 4CO_2(s) → 4CO(g) + Fe_3O_4(s)    Δ*H* = +12.5 kJ\nthe enthalpy of the reaction of Fe_2O_3 with CO\n3Fe_2O_3(s) + CO(g) → CO_2(g) + 2Fe_3O_4(s)\nis ＿＿＿ kJ.",
+      "choices": [
+        "+109",
+        "−59.0",
+        "40.5",
+        "−15.5",
+        "−109"
+      ],
+      "answerIndex": 1,
+      "explanation": "The target needs 3 Fe_2O_3, so multiply reaction 1 by 3: Δ*H* = 3(−28.0) = −84.0 kJ. It needs 2 Fe_3O_4, so multiply reaction 2 by 2: Δ*H* = 2(+12.5) = +25.0 kJ. Adding them, 6 Fe cancels, 8 CO_2 cancels against 9 CO_2 (leaving 1), and 8 CO cancels against 9 CO (leaving 1). Δ*H* = −84.0 + 25.0 = −59.0 kJ."
+    },
+    {
+      "id": "f25-06",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "image": "f25-q06",
+      "prompt": "What is a possible set of quantum numbers for the unpaired electron in the orbital box diagram below?",
+      "choices": [
+        "*n* = 3, *l* = 1, *m_l* = −1, *m_s* = +½",
+        "*n* = 3, *l* = 2, *m_l* = −1, *m_s* = −½",
+        "*n* = 3, *l* = 2, *m_l* = −2, *m_s* = +½",
+        "*n* = 4, *l* = 0, *m_l* = 0, *m_s* = +½",
+        "*n* = 4, *l* = 1, *m_l* = −1, *m_s* = +½"
+      ],
+      "answerIndex": 4,
+      "explanation": "The only unpaired electron is in the 4*p* subshell (the diagram is [Ar]3*d*^{10}4*s*^2 4*p*^5, bromine). 4*p* means *n* = 4 and *l* = 1; *m_l* can be −1, 0, or +1; and an up arrow is *m_s* = +½. E is the only choice with *n* = 4 and *l* = 1. The 3*d* and 4*s* electrons are all paired."
+    },
+    {
+      "id": "f25-49",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "image": "f25-q49",
+      "prompt": "Which element has the following electron configuration?",
+      "choices": [
+        "P",
+        "S",
+        "O",
+        "N",
+        "F"
+      ],
+      "answerIndex": 3,
+      "explanation": "1*s*^2 2*s*^2 2*p*^3: 2 + 2 + 3 = 7 electrons, which is nitrogen. The three 2*p* electrons are unpaired, following Hund's rule."
+    },
+    {
+      "id": "s25-09",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "What is the frequency of a photon that has a wavelength of 5.49 nm? (*c* = 2.9979 × 10^8 m/s)",
+      "choices": [
+        "1.69/s",
+        "5.36 × 10^7/s",
+        "5.46 × 10^{16}/s",
+        "3.35 × 10^8/s",
+        "5.49/s"
+      ],
+      "answerIndex": 2,
+      "explanation": "ν = *c*/λ = (2.9979 × 10^8 m/s) ÷ (5.49 × 10^{-9} m) = 5.46 × 10^{16} s^{-1}. Convert nm to m first."
+    },
+    {
+      "id": "s25-18",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "What is the electron configuration for P^{3-}?",
+      "choices": [
+        "1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^6",
+        "1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^2",
+        "1*s*^2 2*s*^2 2*p*^6 3*s*^2",
+        "1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^3",
+        "1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^6 4*s*^2"
+      ],
+      "answerIndex": 0,
+      "explanation": "P has 15 electrons; P^{3-} gained 3, so it has 18, the same as argon: 1*s*^2 2*s*^2 2*p*^6 3*s*^2 3*p*^6. 3*p*^3 is neutral P, and the choice ending in 4*s*^2 has 20 electrons (Ca)."
+    },
+    {
+      "id": "s25-22",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "Which of the following is a valid set of four quantum numbers for a *d* electron in Mo?",
+      "choices": [
+        "*n* = 4, *l* = 1, *m_l* = 0, *m_s* = +½",
+        "*n* = 5, *l* = 2, *m_l* = 0, *m_s* = −½",
+        "*n* = 4, *l* = 2, *m_l* = −1, *m_s* = +½",
+        "*n* = 5, *l* = 2, *m_l* = −3, *m_s* = +½",
+        "*n* = 3, *l* = 2, *m_l* = −2, *m_s* = +½"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mo is [Kr]5*s*^1 4*d*^5, so its *d* electrons are 4*d*: *n* = 4, *l* = 2, and *m_l* between −2 and +2. A has *l* = 1 (a *p* electron), B is 5*d* (empty in Mo), and D's *m_l* = −3 is impossible for *l* = 2. E describes a 3*d* core electron; the instructor crossed it out because the question is after Mo's valence 4*d* electrons."
+    },
+    {
+      "id": "s25-26",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "How many valence electrons does Ge have?",
+      "choices": [
+        "8",
+        "4",
+        "32",
+        "14",
+        "6"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ge is in group 4A: [Ar]3*d*^{10}4*s*^2 4*p*^2. The valence electrons are the outer-shell 4*s* and 4*p* electrons: 4. 32 is its total electron count."
+    },
+    {
+      "id": "s22-10",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "Which one of the following species has the electron configuration [Ar]3*d*^4?",
+      "choices": [
+        "K^+",
+        "Cr^{2+}",
+        "Fe^{3+}",
+        "Mn^{2+}",
+        "V^{3+}"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cr is [Ar]4*s*^1 3*d*^5. Losing 2 electrons (4*s* first, then one 3*d*) gives Cr^{2+} = [Ar]3*d*^4. Fe^{3+} and Mn^{2+} are both 3*d*^5, V^{3+} is 3*d*^2, and K^+ is just [Ar]."
+    },
+    {
+      "id": "s22-26",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "The ＿＿＿ subshell contains only one orbital.",
+      "choices": [
+        "6*f*",
+        "3*d*",
+        "1*p*",
+        "4*s*",
+        "5*d*"
+      ],
+      "answerIndex": 3,
+      "explanation": "Any *s* subshell has exactly one orbital (*l* = 0, so *m_l* = 0 only). *p* has 3, *d* 5, *f* 7. (A 1*p* subshell doesn't exist anyway, since *l* must be less than *n*.)"
+    },
+    {
+      "id": "s22-28",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "The ground state electron configuration for Zn is ＿＿＿.",
+      "choices": [
+        "[Ar]3*s*^2 3*d*^{10}",
+        "[Ar]4*s*^1 3*d*^{10}",
+        "[Kr]4*s*^2 3*d*^{10}",
+        "[Kr]3*s*^2 3*d*^{10}",
+        "[Ar]4*s*^2 3*d*^{10}"
+      ],
+      "answerIndex": 4,
+      "explanation": "Zn (30 electrons) = [Ar] (18) + 4*s*^2 + 3*d*^{10}. It is not one of the exceptions (that's Cu, [Ar]4*s*^1 3*d*^{10}). [Kr] is too big a core, and 3*s* is already inside [Ar]."
+    },
+    {
+      "id": "s22-31",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "image": "s22-q31",
+      "prompt": "Which orbital-filling diagram represents the anomalous ground state of chromium?",
+      "choices": [
+        "Diagram A",
+        "Diagram B",
+        "Diagram C",
+        "Diagram D"
+      ],
+      "answerIndex": 2,
+      "explanation": "Chromium is [Ar]4*s*^1 3*d*^5: one electron in 4*s* and one in each of the five 3*d* orbitals, all with parallel spins (a half-filled *d* subshell is extra stable). A breaks the Pauli principle (two up arrows in one orbital), B is the \"expected\" 4*s*^2 3*d*^4, and D breaks Hund's rule and has too few electrons."
+    },
+    {
+      "id": "s22-48",
+      "type": "multiple_choice",
+      "section": "quantum",
+      "prompt": "What is the de Broglie wavelength (m) of a 2.0 kg object moving at a speed of 50 m/s?",
+      "choices": [
+        "6.6 × 10^{-36}",
+        "2.6 × 10^{-35}",
+        "1.5 × 10^{35}",
+        "3.8 × 10^{34}",
+        "5.3 × 10^{-33}"
+      ],
+      "answerIndex": 0,
+      "explanation": "λ = *h*/(*mv*) = (6.626 × 10^{-34} J·s) / (2.0 kg × 50 m/s) = 6.626 × 10^{-34} / 100 = 6.6 × 10^{-36} m."
+    },
+    {
+      "id": "f25-03",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "In general, atomic radii",
+      "choices": [
+        "decrease down a group and remain constant across a period.",
+        "decrease down a group and increase across a period.",
+        "increase down a group and increase across a period.",
+        "increase down a group and remain constant across a period.",
+        "increase down a group and decrease across a period."
+      ],
+      "answerIndex": 4,
+      "explanation": "Going down a group adds a shell, so atoms get bigger. Going across a period adds protons to the same shell, which pulls the electrons in, so atoms get smaller."
+    },
+    {
+      "id": "f25-09",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which elements have an attraction to electrons?",
+      "choices": [
+        "transition metals",
+        "main group metals",
+        "main group nonmetals",
+        "semiconductors",
+        "noble gases"
+      ],
+      "answerIndex": 2,
+      "explanation": "Main-group nonmetals have nearly full valence shells and high effective nuclear charge, so they attract electrons (high electronegativity, favorable electron affinity). Metals tend to lose electrons, and noble gases already have full shells."
+    },
+    {
+      "id": "f25-23",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Place the following ions in order from smallest to largest ionic radii: P^{3-}, K^+, Na^+, and Cl^-.",
+      "choices": [
+        "Na^+ < K^+ < Cl^- < P^{3-}",
+        "K^+ < Na^+ < Cl^- < P^{3-}",
+        "Cl^- < P^{3-} < Na^+ < K^+",
+        "Cl^- < P^{3-} < K^+ < Na^+",
+        "P^{3-} < Cl^- < K^+ < Na^+"
+      ],
+      "answerIndex": 0,
+      "explanation": "Na^+ has only 10 electrons (two shells), so it is smallest. K^+, Cl^-, and P^{3-} all have 18 electrons; with the same electrons, more protons pull harder, so K^+ (19 p) < Cl^- (17 p) < P^{3-} (15 p)."
+    },
+    {
+      "id": "s25-16",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which element has the largest atomic radius of the elements Ca, Se, S or Li?",
+      "choices": [
+        "Li",
+        "Se",
+        "S",
+        "Ca",
+        "All are equal size"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ca and Se are in period 4 (more shells than S or Li). Across period 4, Ca (group 2A) is far left of Se (group 6A), so Ca is larger. Radius grows down and to the left."
+    },
+    {
+      "id": "s25-50",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which of the following processes will release the most energy?",
+      "choices": [
+        "Cl(g) + e^- → Cl^-(g)",
+        "Kr(g) + e^- → Kr^-(g)",
+        "Rb(g) + e^- → Rb^-(g)",
+        "Cl^-(g) + e^- → Cl^{2-}(g)",
+        "Mg(g) + e^- → Mg^-(g)"
+      ],
+      "answerIndex": 0,
+      "explanation": "This is electron affinity. Chlorine has the most negative electron affinity of any element: one more electron completes its octet, releasing about 349 kJ/mol. Kr (a noble gas) and Mg (filled 3*s*) resist an extra electron, Rb releases very little, and pushing an electron onto an already negative Cl^- **costs** energy."
+    },
+    {
+      "id": "s22-03",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Of the following, which gives the correct order for atomic radius for Ca, K, As, Ge and Kr?",
+      "choices": [
+        "Kr > Ge > As > K > Ca",
+        "Ca > K > As > Ge > Kr",
+        "Kr > As > Ge > Ca > K",
+        "Ge > As > Kr > K > Ca",
+        "K > Ca > Ge > As > Kr"
+      ],
+      "answerIndex": 4,
+      "explanation": "All five are in period 4, so radius just decreases left to right: K (1A) > Ca (2A) > Ge (4A) > As (5A) > Kr (8A). Choice C is the same list written backwards."
+    },
+    {
+      "id": "s22-20",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which of these elements has the most favorable (most negative) electron affinity?",
+      "choices": [
+        "N",
+        "Ne",
+        "S",
+        "Ca"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sulfur, a nonmetal two electrons short of an octet, releases about 200 kJ/mol when it gains an electron. N's half-filled 2*p* gives it almost no electron affinity, and Ne (full shell) and Ca (full 4*s*) don't want an electron."
+    },
+    {
+      "id": "s22-34",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which equation correctly represents the **first** ionization of calcium?",
+      "choices": [
+        "Ca^+(g) + e^- → Ca(g)",
+        "Ca(g) → Ca^-(g) + e^-",
+        "Ca(g) → Ca^+(g) + e^-",
+        "Ca^-(g) → Ca(g) + e^-",
+        "Ca(g) + e^- → Ca^-(g)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ionization removes an electron from a neutral gaseous atom, leaving a 1+ ion: Ca(g) → Ca^+(g) + e^-. E is electron affinity (adding an electron)."
+    },
+    {
+      "id": "s22-39",
+      "type": "multiple_choice",
+      "section": "trends",
+      "prompt": "Which ion has the largest radius?\nCa^{2+}, Ca^+, Br^-, K^+",
+      "choices": [
+        "Ca^+",
+        "K^+",
+        "Ca^{2+}",
+        "Br^-"
+      ],
+      "answerIndex": 3,
+      "explanation": "Br^- has 36 electrons in four shells and is an anion (extra electron repulsion), so it is much bigger than the period-4 cations, which have 17–19 electrons in three shells."
+    },
+    {
+      "id": "f25-19",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "image": "f25-q19",
+      "prompt": "Which of the following are resonance structures for sulfur dioxide, SO_2?",
+      "choices": [
+        "1 and 2",
+        "2 and 4",
+        "3 and 4",
+        "1, 2, and 3",
+        "2, 3, and 4"
+      ],
+      "answerIndex": 1,
+      "explanation": "Structures 2 (O=S–O) and 4 (O–S=O) give every atom an octet and differ only in which O holds the double bond, so they are the resonance pair. In 1, S has only 6 electrons. In 3, S has 10 electrons (an expanded octet), so it isn't one of the octet resonance forms."
+    },
+    {
+      "id": "f25-50",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "prompt": "Which of the following covalent compounds is most polar?",
+      "choices": [
+        "C_2H_6",
+        "CO_2",
+        "HF",
+        "BF_3",
+        "CCl_4"
+      ],
+      "answerIndex": 2,
+      "explanation": "HF has a very polar bond (ΔEN ≈ 1.9) and nothing to cancel it, so it has a large dipole. CO_2 (linear), BF_3 (trigonal planar), and CCl_4 (tetrahedral) are symmetric, so their bond dipoles cancel, and C_2H_6 has nearly nonpolar C–H bonds."
+    },
+    {
+      "id": "s25-05",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "prompt": "Which of the following substances will have a nonzero dipole moment?",
+      "choices": [
+        "CO_2",
+        "O_2",
+        "Cl_2O",
+        "CH_4",
+        "SF_6"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cl_2O is like water: O has two bonds and two lone pairs, so the molecule is bent and its polar O–Cl bonds don't cancel. CO_2 (linear), CH_4 (tetrahedral), and SF_6 (octahedral) are symmetric, and O_2 has a nonpolar bond."
+    },
+    {
+      "id": "s25-15",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "image": "s25-q15",
+      "prompt": "What is the correct Lewis structure for CO_2?",
+      "choices": [
+        "Structure a",
+        "Structure b",
+        "Structure c",
+        "Structure d",
+        "Structure e"
+      ],
+      "answerIndex": 1,
+      "explanation": "CO_2 has 4 + 2(6) = 16 valence electrons. In b, O=C=O, each O has two lone pairs and C has none: 16 electrons, and every atom has an octet. a and d have 20 electrons, c gives C 12 electrons, and e leaves C with only 4."
+    },
+    {
+      "id": "s22-04",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "image": "s22-q04",
+      "prompt": "The Lewis structure of the CO_3^{2-} ion is ＿＿＿.",
+      "choices": [
+        "Structure A",
+        "Structure B",
+        "Structure C",
+        "Structure D",
+        "Structure E"
+      ],
+      "answerIndex": 0,
+      "explanation": "CO_3^{2-} has 4 + 3(6) + 2 = 24 valence electrons. A uses all 24 and gives every atom an octet: one C=O (two lone pairs on that O) and two C–O (three lone pairs each). B has the wrong skeleton, C leaves unpaired electrons on two O, D gives C five bonds, and E leaves C with only 6 electrons."
+    },
+    {
+      "id": "s22-16",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "image": "s22-q16",
+      "prompt": "The formal charge on sulfur in SO_4^{2-} is ＿＿＿, where the Lewis structure of the ion is shown.",
+      "choices": [
+        "+4",
+        "−4",
+        "−2",
+        "+2",
+        "0"
+      ],
+      "answerIndex": 4,
+      "explanation": "Formal charge = valence − nonbonding electrons − ½(bonding electrons). S: 6 valence, 0 lone-pair electrons, 6 bonds = 12 bonding electrons. 6 − 0 − 6 = 0. The 2− charge sits on the two single-bonded O atoms (−1 each)."
+    },
+    {
+      "id": "s22-38",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "prompt": "Given the electronegativities below, which covalent single bond is most polar?\nH 2.1, C 2.5, N 3.0, O 3.5",
+      "choices": [
+        "N–H",
+        "O–H",
+        "O–C",
+        "C–H",
+        "O–N"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bond polarity follows the electronegativity difference. O–H: 3.5 − 2.1 = 1.4, the largest. O–C 1.0, N–H 0.9, O–N 0.5, C–H 0.4."
+    },
+    {
+      "id": "s22-49",
+      "type": "multiple_choice",
+      "section": "lewis",
+      "prompt": "How many equivalent resonance forms can be drawn for SO_2 without expanding octet on the sulfur atom (sulfur is the central atom)?",
+      "choices": [
+        "3",
+        "1",
+        "0",
+        "4",
+        "2"
+      ],
+      "answerIndex": 4,
+      "explanation": "With octets only, S makes one double bond and one single bond: O=S–O or O–S=O. These two are equivalent resonance forms."
+    },
+    {
+      "id": "f25-26",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "image": "f25-q26",
+      "prompt": "Which molecule will have the following valence molecular orbital level energy diagram?",
+      "choices": [
+        "Li_2",
+        "Be_2",
+        "B_2",
+        "C_2",
+        "N_2"
+      ],
+      "answerIndex": 3,
+      "explanation": "The diagram holds 8 valence electrons (2 in σ_{2s}, 2 in σ^∗_{2s}, 4 in π_{2p}). Carbon has 4 valence electrons, so C_2 has 8. Li_2 has 2, Be_2 4, B_2 6, and N_2 10. Bond order = (6 − 2)/2 = 2."
+    },
+    {
+      "id": "f25-39",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "What is the hybridization of the central atom in a molecule with a trigonal-planar geometry?",
+      "choices": [
+        "*sp*",
+        "*sp*^2",
+        "*sp*^3",
+        "*sp*^3*d*",
+        "*sp*^3*d*^2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trigonal planar means 3 electron groups, which need 3 hybrid orbitals: one *s* + two *p* = *sp*^2."
+    },
+    {
+      "id": "f25-45",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "In which molecule is the central atom *sp*^3 hybridized and has one lone electron-pair?",
+      "choices": [
+        "SO_2",
+        "BeCl_2",
+        "BCl_3",
+        "PH_3",
+        "SF_4"
+      ],
+      "answerIndex": 3,
+      "explanation": "P in PH_3 has 3 bonds and 1 lone pair = 4 electron groups → *sp*^3, trigonal pyramidal. SO_2 is *sp*^2 (with one lone pair), BeCl_2 is *sp*, BCl_3 is *sp*^2, and SF_4 is *sp*^3*d*."
+    },
+    {
+      "id": "s25-12",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "What is the predicted molecular shape for NH_3?",
+      "choices": [
+        "Octahedral",
+        "Tetrahedral",
+        "Square planar",
+        "Linear",
+        "Trigonal pyramidal"
+      ],
+      "answerIndex": 4,
+      "explanation": "N has 3 bonds and 1 lone pair: 4 electron groups (tetrahedral electron geometry). With one corner a lone pair, the shape of the atoms is trigonal pyramidal."
+    },
+    {
+      "id": "s25-13",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "What is the F–C–F bond angle for CF_4?",
+      "choices": [
+        "109.5°",
+        "90°",
+        "180°",
+        "120°",
+        "35°"
+      ],
+      "answerIndex": 0,
+      "explanation": "C has 4 bonds and no lone pairs, like CH_4: tetrahedral, 109.5°."
+    },
+    {
+      "id": "s25-45",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "image": "s25-q45",
+      "prompt": "How many pi and sigma bonds are present in the molecule below?",
+      "choices": [
+        "3 pi bonds, 11 sigma bonds",
+        "2 pi bonds, 12 sigma bonds",
+        "1 pi bond, 12 sigma bonds",
+        "4 pi bonds, 10 sigma bonds",
+        "2 pi bonds, 4 sigma bonds"
+      ],
+      "answerIndex": 1,
+      "explanation": "Every single bond is 1 σ; a triple bond is 1 σ + 2 π. C–H bonds: 3 + 2 + 3 = 8. C–C single bonds: 3. The C≡C adds 1 σ and 2 π. Total: 8 + 3 + 1 = 12 σ and 2 π."
+    },
+    {
+      "id": "s22-09",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "image": "s22-q09",
+      "prompt": "Which of the following molecular shapes should be nonlinear?",
+      "choices": [
+        "only I",
+        "only II",
+        "only III",
+        "II and III",
+        "I and III"
+      ],
+      "answerIndex": 1,
+      "explanation": "Count electron groups on A (each double bond counts once). I: 2 bonds, 0 lone pairs → linear. II: 2 bonds + 2 lone pairs = 4 groups → bent. III: 2 bonds + 3 lone pairs = 5 groups; the lone pairs sit in the equatorial plane, leaving the two X atoms opposite each other → linear. Only II is nonlinear."
+    },
+    {
+      "id": "s22-15",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "There are ＿＿＿ σ and ＿＿＿ π bonds in the H–C≡C–H molecule.",
+      "choices": [
+        "3 and 4",
+        "3 and 2",
+        "5 and 0",
+        "2 and 3",
+        "4 and 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Two C–H single bonds = 2 σ. The C≡C triple bond = 1 σ + 2 π. Total: 3 σ and 2 π."
+    },
+    {
+      "id": "s22-23",
+      "type": "multiple_choice",
+      "section": "shapes",
+      "prompt": "According to VSEPR theory, if there are five electron clouds in the valence shell of an atom, they will be arranged in a(n) ＿＿＿ geometry.",
+      "choices": [
+        "tetrahedral",
+        "trigonal planar",
+        "linear",
+        "trigonal bipyramidal",
+        "octahedral"
+      ],
+      "answerIndex": 3,
+      "explanation": "2 groups: linear. 3: trigonal planar. 4: tetrahedral. **5: trigonal bipyramidal.** 6: octahedral."
+    },
+    {
+      "id": "f25-38",
+      "type": "multiple_choice",
+      "section": "imf",
+      "prompt": "You are given three unidentified liquids and asked to rank them by the strengths of their intermolecular forces. A process for ranking them might involve",
+      "choices": [
+        "mixing each of them separately with silver nitrate and observing a color change.",
+        "heating them up separately and determining the temperature at which each boils.",
+        "determining the densities of each liquid.",
+        "adding solid zinc to each liquid and observing the speed at which they react.",
+        "measuring the temperature, volume, and pressure of each liquid."
+      ],
+      "answerIndex": 1,
+      "explanation": "Boiling separates the molecules from each other, so the stronger the intermolecular forces, the higher the boiling point. The other choices test chemical reactivity or properties unrelated to IMFs."
+    },
+    {
+      "id": "s25-40",
+      "type": "multiple_choice",
+      "section": "imf",
+      "prompt": "Which of the following is the strongest of all intermolecular reactions?",
+      "choices": [
+        "Dispersion forces",
+        "Covalent bond",
+        "Dipole–dipole interactions",
+        "Hydrogen bonding",
+        "All of these are equal in force"
+      ],
+      "answerIndex": 1,
+      "explanation": "The instructor's answer in the review was covalent bond: of the forces listed it is by far the strongest, since it holds atoms together inside a molecule. Strictly speaking a covalent bond is an **intra**molecular force; among the true intermolecular forces listed, hydrogen bonding is strongest (dispersion < dipole–dipole < hydrogen bonding)."
+    },
+    {
+      "id": "s22-07",
+      "type": "multiple_choice",
+      "section": "imf",
+      "prompt": "Which is expected to have the largest dispersion forces?",
+      "choices": [
+        "CO_2",
+        "C_2H_6",
+        "C_8H_{18}",
+        "N_2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dispersion forces grow with the number of electrons and the size of the molecule. C_8H_{18} (114 g/mol) is by far the biggest here."
+    },
+    {
+      "id": "s22-12",
+      "type": "multiple_choice",
+      "section": "imf",
+      "prompt": "Which one of the following should have the lowest boiling point?",
+      "choices": [
+        "H_2O",
+        "H_2S",
+        "PH_3",
+        "SiH_4",
+        "HCl"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lowest boiling point means weakest intermolecular forces. SiH_4 is tetrahedral and nonpolar, so it has only dispersion forces. H_2S, PH_3, and HCl are polar (dipole–dipole), and H_2O has hydrogen bonding."
+    },
+    {
+      "id": "s22-14",
+      "type": "multiple_choice",
+      "section": "imf",
+      "image": [
+        "s22-q14",
+        "s22-q14-labelled"
+      ],
+      "prompt": "On the phase diagram shown above, the coordinates of point ＿＿＿ correspond to the critical temperature and pressure.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answerIndex": 1,
+      "explanation": "The critical point is where the liquid–gas (vapor-pressure) curve **ends**: point B. A, where three lines meet, is the triple point. C is on the solid–gas line, and D is on the solid–liquid line."
+    },
+    {
+      "id": "s22-24",
+      "type": "multiple_choice",
+      "section": "imf",
+      "prompt": "How many unit cells share an atom that is on the face of a face-centered cubic unit cell?",
+      "choices": [
+        "1",
+        "8",
+        "0",
+        "2",
+        "4"
+      ],
+      "answerIndex": 3,
+      "explanation": "A face is shared by exactly two neighboring cubes, so a face atom belongs ½ to each of 2 unit cells. A corner atom is shared by 8 cells."
+    }
+  ]
+}

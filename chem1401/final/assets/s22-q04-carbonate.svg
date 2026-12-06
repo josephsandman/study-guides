@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 520" width="770" height="520" role="img" aria-label="Five bracketed CO3 2− structures. A: C double-bonded to a top O with two lone pairs and single-bonded to two lower O atoms with three lone pairs each. B: a four-membered ring, C bonded to two O atoms that are both bonded to the third O, with lone pairs and single dots scattered on the atoms. C: like A, but each lower O has two lone pairs and one single unpaired dot. D: C double-bonded to two upper O atoms with two lone pairs each and single-bonded to a lower O with three lone pairs. E: C single-bonded to all three O atoms, each with three lone pairs.">
+<title>Five bracketed CO3 2− structures. A: C double-bonded to a top O with two lone pairs and single-bonded to two lower O atoms with three lone pairs each. B: a four-membered ring, C bonded to two O atoms that are both bonded to the third O, with lone pairs and single dots scattered on the atoms. C: like A, but each lower O has two lone pairs and one single unpaired dot. D: C double-bonded to two upper O atoms with two lone pairs each and single-bonded to a lower O with three lone pairs. E: C single-bonded to all three O atoms, each with three lone pairs.</title>
+<rect width="770" height="520" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<g transform="translate(0 0)">
+<text x="20" y="30" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">A)</text>
+<line x1="136.4" y1="115.0" x2="136.4" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="143.6" y1="115.0" x2="143.6" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="130.6" y1="141.7" x2="93.4" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="149.4" y1="141.7" x2="186.6" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="140" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+<text x="140" y="70" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="84" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="196" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="122.0" cy="67.0" r="2.3"/><circle cx="122.0" cy="57.0" r="2.3"/>
+<circle cx="158.0" cy="57.0" r="2.3"/><circle cx="158.0" cy="67.0" r="2.3"/>
+<circle cx="66.0" cy="205.0" r="2.3"/><circle cx="66.0" cy="195.0" r="2.3"/>
+<circle cx="102.0" cy="195.0" r="2.3"/><circle cx="102.0" cy="205.0" r="2.3"/>
+<circle cx="89.0" cy="218.0" r="2.3"/><circle cx="79.0" cy="218.0" r="2.3"/>
+<circle cx="178.0" cy="205.0" r="2.3"/><circle cx="178.0" cy="195.0" r="2.3"/>
+<circle cx="214.0" cy="195.0" r="2.3"/><circle cx="214.0" cy="205.0" r="2.3"/>
+<circle cx="201.0" cy="218.0" r="2.3"/><circle cx="191.0" cy="218.0" r="2.3"/>
+<path d="M58 38 H48 V240 H58" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M222 38 H232 V240 H222" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="238" y="50" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+<g transform="translate(0 0)">
+<text x="270" y="30" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">B)</text>
+<line x1="381.3" y1="74.2" x2="342.7" y2="127.8" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="398.7" y1="74.2" x2="437.3" y2="127.8" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="342.7" y1="152.2" x2="381.3" y2="205.8" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="437.3" y1="152.2" x2="398.7" y2="205.8" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="390" y="70" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+<text x="334" y="148" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="446" y="148" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="390" y="226" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="372.0" cy="67.0" r="2.3"/><circle cx="372.0" cy="57.0" r="2.3"/>
+<circle cx="408.0" cy="57.0" r="2.3"/><circle cx="408.0" cy="67.0" r="2.3"/>
+<circle cx="316.0" cy="145.0" r="2.3"/><circle cx="316.0" cy="135.0" r="2.3"/>
+<circle cx="334.0" cy="122.0" r="2.3"/>
+<circle cx="334.0" cy="158.0" r="2.3"/>
+<circle cx="464.0" cy="135.0" r="2.3"/><circle cx="464.0" cy="145.0" r="2.3"/>
+<circle cx="446.0" cy="122.0" r="2.3"/>
+<circle cx="446.0" cy="158.0" r="2.3"/>
+<circle cx="395.0" cy="236.0" r="2.3"/><circle cx="385.0" cy="236.0" r="2.3"/>
+<circle cx="372.0" cy="218.0" r="2.3"/>
+<circle cx="408.0" cy="218.0" r="2.3"/>
+<path d="M308 38 H298 V240 H308" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M472 38 H482 V240 H472" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="488" y="50" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+<g transform="translate(0 0)">
+<text x="520" y="30" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">C)</text>
+<line x1="636.4" y1="115.0" x2="636.4" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/><line x1="643.6" y1="115.0" x2="643.6" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="630.6" y1="141.7" x2="593.4" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="649.4" y1="141.7" x2="686.6" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="640" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+<text x="640" y="70" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="584" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="696" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="622.0" cy="67.0" r="2.3"/><circle cx="622.0" cy="57.0" r="2.3"/>
+<circle cx="658.0" cy="57.0" r="2.3"/><circle cx="658.0" cy="67.0" r="2.3"/>
+<circle cx="566.0" cy="205.0" r="2.3"/><circle cx="566.0" cy="195.0" r="2.3"/>
+<circle cx="589.0" cy="218.0" r="2.3"/><circle cx="579.0" cy="218.0" r="2.3"/>
+<circle cx="602.0" cy="200.0" r="2.3"/>
+<circle cx="714.0" cy="195.0" r="2.3"/><circle cx="714.0" cy="205.0" r="2.3"/>
+<circle cx="701.0" cy="218.0" r="2.3"/><circle cx="691.0" cy="218.0" r="2.3"/>
+<circle cx="678.0" cy="200.0" r="2.3"/>
+<path d="M558 38 H548 V240 H558" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M722 38 H732 V240 H722" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="738" y="50" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+<g transform="translate(0 260)">
+<text x="145" y="30" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">D)</text>
+<line x1="253.0" y1="125.3" x2="217.3" y2="79.1" stroke="#1a1a1a" stroke-width="1.8"/><line x1="258.7" y1="120.9" x2="223.0" y2="74.7" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="271.3" y1="120.9" x2="307.0" y2="74.7" stroke="#1a1a1a" stroke-width="1.8"/><line x1="277.0" y1="125.3" x2="312.7" y2="79.1" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="265.0" y1="150.0" x2="265.0" y2="190.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="265" y="143" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+<text x="211" y="73" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="319" y="73" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="265" y="213" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="206.0" cy="47.0" r="2.3"/><circle cx="216.0" cy="47.0" r="2.3"/>
+<circle cx="193.0" cy="70.0" r="2.3"/><circle cx="193.0" cy="60.0" r="2.3"/>
+<circle cx="314.0" cy="47.0" r="2.3"/><circle cx="324.0" cy="47.0" r="2.3"/>
+<circle cx="337.0" cy="60.0" r="2.3"/><circle cx="337.0" cy="70.0" r="2.3"/>
+<circle cx="247.0" cy="210.0" r="2.3"/><circle cx="247.0" cy="200.0" r="2.3"/>
+<circle cx="283.0" cy="200.0" r="2.3"/><circle cx="283.0" cy="210.0" r="2.3"/>
+<circle cx="270.0" cy="223.0" r="2.3"/><circle cx="260.0" cy="223.0" r="2.3"/>
+<path d="M183 38 H173 V240 H183" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M347 38 H357 V240 H347" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="363" y="50" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+<g transform="translate(0 260)">
+<text x="395" y="30" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">E)</text>
+<line x1="515.0" y1="115.0" x2="515.0" y2="77.0" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="505.6" y1="141.7" x2="468.4" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="524.4" y1="141.7" x2="561.6" y2="188.3" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="515" y="138" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">C</text>
+<text x="515" y="70" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="459" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<text x="571" y="208" font-size="24" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="497.0" cy="67.0" r="2.3"/><circle cx="497.0" cy="57.0" r="2.3"/>
+<circle cx="533.0" cy="57.0" r="2.3"/><circle cx="533.0" cy="67.0" r="2.3"/>
+<circle cx="510.0" cy="44.0" r="2.3"/><circle cx="520.0" cy="44.0" r="2.3"/>
+<circle cx="441.0" cy="205.0" r="2.3"/><circle cx="441.0" cy="195.0" r="2.3"/>
+<circle cx="477.0" cy="195.0" r="2.3"/><circle cx="477.0" cy="205.0" r="2.3"/>
+<circle cx="464.0" cy="218.0" r="2.3"/><circle cx="454.0" cy="218.0" r="2.3"/>
+<circle cx="553.0" cy="205.0" r="2.3"/><circle cx="553.0" cy="195.0" r="2.3"/>
+<circle cx="589.0" cy="195.0" r="2.3"/><circle cx="589.0" cy="205.0" r="2.3"/>
+<circle cx="576.0" cy="218.0" r="2.3"/><circle cx="566.0" cy="218.0" r="2.3"/>
+<path d="M433 38 H423 V240 H433" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><path d="M597 38 H607 V240 H597" fill="none" stroke="#1a1a1a" stroke-width="1.6"/><text x="613" y="50" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a">2−</text>
+</g>
+</g>
+</svg>

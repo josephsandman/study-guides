@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="Ball-and-stick model of one discrete molecule, CH3COOH: a C bonded to three H atoms and to a second C; the second C has a double bond to an O and a single bond to an O that carries an H.">
+<title>Ball-and-stick model of one discrete molecule, CH3COOH: a C bonded to three H atoms and to a second C; the second C has a double bond to an O and a single bond to an O that carries an H.</title>
+<rect width="500" height="320" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<line x1="150.0" y1="190.0" x2="92.0" y2="112.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="150.0" y1="190.0" x2="82.0" y2="252.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="150.0" y1="190.0" x2="176.0" y2="282.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="150.0" y1="190.0" x2="250.0" y2="150.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="246.0" y1="150.0" x2="246.0" y2="52.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="254.0" y1="150.0" x2="254.0" y2="52.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="250.0" y1="150.0" x2="350.0" y2="192.0" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="350.0" y1="192.0" x2="432.0" y2="132.0" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="92" cy="112" r="16" fill="#f2f2ee" stroke="#1a1a1a" stroke-width="1.8"/><text x="92" y="119" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">H</text>
+<circle cx="82" cy="252" r="16" fill="#f2f2ee" stroke="#1a1a1a" stroke-width="1.8"/><text x="82" y="259" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">H</text>
+<circle cx="176" cy="282" r="16" fill="#f2f2ee" stroke="#1a1a1a" stroke-width="1.8"/><text x="176" y="289" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">H</text>
+<circle cx="432" cy="132" r="16" fill="#f2f2ee" stroke="#1a1a1a" stroke-width="1.8"/><text x="432" y="139" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">H</text>
+<circle cx="150" cy="190" r="21" fill="#bdbdb8" stroke="#1a1a1a" stroke-width="1.8"/><text x="150" y="197" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">C</text>
+<circle cx="250" cy="150" r="21" fill="#bdbdb8" stroke="#1a1a1a" stroke-width="1.8"/><text x="250" y="157" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">C</text>
+<circle cx="250" cy="52" r="19" fill="#e6e6e1" stroke="#1a1a1a" stroke-width="1.8"/><text x="250" y="59" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">O</text>
+<circle cx="350" cy="192" r="19" fill="#e6e6e1" stroke="#1a1a1a" stroke-width="1.8"/><text x="350" y="199" font-size="20" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a">O</text>
+</g>
+</svg>

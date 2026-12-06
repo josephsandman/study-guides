@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="Four orbital-filling diagrams, each starting with [Ar]. A: 4s holds two up arrows; 3d has four single up arrows and one empty orbital. B: 4s holds a paired up and down arrow; 3d has four single up arrows and one empty orbital. C: 4s holds one up arrow; 3d has five single up arrows. D: 4s holds a pair; 3d has one pair, two single up arrows and two empty orbitals.">
+<title>Four orbital-filling diagrams, each starting with [Ar]. A: 4s holds two up arrows; 3d has four single up arrows and one empty orbital. B: 4s holds a paired up and down arrow; 3d has four single up arrows and one empty orbital. C: 4s holds one up arrow; 3d has five single up arrows. D: 4s holds a pair; 3d has one pair, two single up arrows and two empty orbitals.</title>
+<rect width="560" height="420" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#1a1a1a" stroke-linecap="round">
+<text x="20" y="30" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">A)</text>
+<text x="80" y="62" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">[Ar]</text>
+<line x1="130.0" y1="78.0" x2="190.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="153.0" y1="75.0" x2="153.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M153 45 L148.5 54 L157.5 54 Z"/>
+<line x1="167.0" y1="75.0" x2="167.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M167 45 L162.5 54 L171.5 54 Z"/>
+<text x="160" y="104" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">4s</text>
+<line x1="224.0" y1="78.0" x2="276.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="250.0" y1="75.0" x2="250.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M250 45 L245.5 54 L254.5 54 Z"/>
+<line x1="294.0" y1="78.0" x2="346.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="320.0" y1="75.0" x2="320.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M320 45 L315.5 54 L324.5 54 Z"/>
+<line x1="364.0" y1="78.0" x2="416.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="390.0" y1="75.0" x2="390.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M390 45 L385.5 54 L394.5 54 Z"/>
+<line x1="434.0" y1="78.0" x2="486.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="460.0" y1="75.0" x2="460.0" y2="50.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M460 45 L455.5 54 L464.5 54 Z"/>
+<line x1="504.0" y1="78.0" x2="556.0" y2="78.0" stroke="#1a1a1a" stroke-width="2"/>
+
+<text x="390" y="104" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">3d</text>
+<text x="20" y="125" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">B)</text>
+<text x="80" y="157" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">[Ar]</text>
+<line x1="130.0" y1="173.0" x2="190.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="153.0" y1="170.0" x2="153.0" y2="145.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M153 140 L148.5 149 L157.5 149 Z"/><line x1="167.0" y1="140.0" x2="167.0" y2="164.6" stroke="#1a1a1a" stroke-width="1.8"/><path d="M167 170 L162.5 161 L171.5 161 Z"/>
+<text x="160" y="199" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">4s</text>
+<line x1="224.0" y1="173.0" x2="276.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="250.0" y1="170.0" x2="250.0" y2="145.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M250 140 L245.5 149 L254.5 149 Z"/>
+<line x1="294.0" y1="173.0" x2="346.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="320.0" y1="170.0" x2="320.0" y2="145.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M320 140 L315.5 149 L324.5 149 Z"/>
+<line x1="364.0" y1="173.0" x2="416.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="390.0" y1="170.0" x2="390.0" y2="145.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M390 140 L385.5 149 L394.5 149 Z"/>
+<line x1="434.0" y1="173.0" x2="486.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="460.0" y1="170.0" x2="460.0" y2="145.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M460 140 L455.5 149 L464.5 149 Z"/>
+<line x1="504.0" y1="173.0" x2="556.0" y2="173.0" stroke="#1a1a1a" stroke-width="2"/>
+
+<text x="390" y="199" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">3d</text>
+<text x="20" y="220" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">C)</text>
+<text x="80" y="252" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">[Ar]</text>
+<line x1="130.0" y1="268.0" x2="190.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="160.0" y1="265.0" x2="160.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M160 235 L155.5 244 L164.5 244 Z"/>
+<text x="160" y="294" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">4s</text>
+<line x1="224.0" y1="268.0" x2="276.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="250.0" y1="265.0" x2="250.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M250 235 L245.5 244 L254.5 244 Z"/>
+<line x1="294.0" y1="268.0" x2="346.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="320.0" y1="265.0" x2="320.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M320 235 L315.5 244 L324.5 244 Z"/>
+<line x1="364.0" y1="268.0" x2="416.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="390.0" y1="265.0" x2="390.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M390 235 L385.5 244 L394.5 244 Z"/>
+<line x1="434.0" y1="268.0" x2="486.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="460.0" y1="265.0" x2="460.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M460 235 L455.5 244 L464.5 244 Z"/>
+<line x1="504.0" y1="268.0" x2="556.0" y2="268.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="530.0" y1="265.0" x2="530.0" y2="240.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M530 235 L525.5 244 L534.5 244 Z"/>
+<text x="390" y="294" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">3d</text>
+<text x="20" y="315" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a">D)</text>
+<text x="80" y="347" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a">[Ar]</text>
+<line x1="130.0" y1="363.0" x2="190.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="153.0" y1="360.0" x2="153.0" y2="335.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M153 330 L148.5 339 L157.5 339 Z"/><line x1="167.0" y1="330.0" x2="167.0" y2="354.6" stroke="#1a1a1a" stroke-width="1.8"/><path d="M167 360 L162.5 351 L171.5 351 Z"/>
+<text x="160" y="389" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">4s</text>
+<line x1="224.0" y1="363.0" x2="276.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="243.0" y1="360.0" x2="243.0" y2="335.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M243 330 L238.5 339 L247.5 339 Z"/><line x1="257.0" y1="330.0" x2="257.0" y2="354.6" stroke="#1a1a1a" stroke-width="1.8"/><path d="M257 360 L252.5 351 L261.5 351 Z"/>
+<line x1="294.0" y1="363.0" x2="346.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="320.0" y1="360.0" x2="320.0" y2="335.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M320 330 L315.5 339 L324.5 339 Z"/>
+<line x1="364.0" y1="363.0" x2="416.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="390.0" y1="360.0" x2="390.0" y2="335.4" stroke="#1a1a1a" stroke-width="1.8"/><path d="M390 330 L385.5 339 L394.5 339 Z"/>
+<line x1="434.0" y1="363.0" x2="486.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+
+<line x1="504.0" y1="363.0" x2="556.0" y2="363.0" stroke="#1a1a1a" stroke-width="2"/>
+
+<text x="390" y="389" font-size="19" text-anchor="middle" font-weight="normal" font-style="italic" fill="#1a1a1a">3d</text>
+</g>
+</svg>

@@ -62,7 +62,7 @@ h1, h2, h3 { line-height: 1.15; margin: 0; font-weight: 600; letter-spacing: -0.
 p { margin: 0; }
 img { max-width: 100%; display: block; }
 
-sub, sup { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; }
+sub, sup { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; white-space: nowrap; }
 sup { top: -0.5em; }
 sub { bottom: -0.25em; }
 
@@ -212,7 +212,7 @@ select {
   color: var(--muted);
 }
 .ebox .term { font-size: clamp(1.5rem, 5.5vw, 2.4rem); font-weight: 600; }
-.ebox .ask { font-size: clamp(1.05rem, 3.6vw, 1.35rem); font-weight: 500; }
+.ebox .ask { font-size: clamp(1.05rem, 3.6vw, 1.35rem); font-weight: 500; white-space: pre-line; }
 .ebox .body { font-size: 1.05rem; font-weight: 400; }
 
 /* --- home --- */
@@ -338,7 +338,7 @@ select {
   border: 1px solid var(--rule);
   border-left: 4px solid var(--bad);
 }
-.missed .q { font-weight: 600; }
+.missed .q { font-weight: 600; white-space: pre-line; }
 .missed .line { font-size: 0.9rem; }
 .missed .line b { font-weight: 500; }
 
